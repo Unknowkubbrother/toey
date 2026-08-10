@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>การรับมือความเครียดเพื่อสร้างความพร้อมก่อนสอบ</title>
+<meta name="description" content="สื่อการสอนสุขภาพจิตศึกษา เรื่องการรับมือความเครียดเพื่อสร้างความพร้อมก่อนสอบ พร้อมห้องฝึก 7 เทคนิค">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@500;600;700&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* ══════════ TOKENS ══════════ */
+:root{
+  --paper:#FFFFFF;
+  --mist:#F5F7FB;
+  --mist-2:#EDF1F8;
+  --ink:#141830;
+  --body:#3E4763;
+  --muted:#79839E;
+  --line:#E4E9F2;
+  --line-2:#D3DAE8;
+
+  --teal:#0E9184;      --teal-s:#E4F5F2;
+  --indigo:#3B4CBE;    --indigo-s:#ECEEFC;
+  --amber:#C57C12;     --amber-s:#FCF2E1;
+  --rose:#CE3E58;      --rose-s:#FCEBEE;
+
+  --sh-1:0 1px 2px rgba(20,24,48,.05), 0 6px 18px -12px rgba(20,24,48,.14);
+  --sh-2:0 2px 6px rgba(20,24,48,.06), 0 20px 40px -24px rgba(20,24,48,.22);
+
+  --r-s:12px; --r-m:18px; --r-l:26px;
+
+  --f-d:'Bai Jamjuree','IBM Plex Sans Thai Looped',sans-serif;
+  --f-b:'IBM Plex Sans Thai Looped','Bai Jamjuree',sans-serif;
+  --f-m:'IBM Plex Mono',ui-monospace,monospace;
+
+  --rail:250px;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+body{
+  margin:0; background:var(--paper); color:var(--body);
+  font-family:var(--f-b); font-size:17px; line-height:1.95;
+  overflow-x:hidden; -webkit-font-smoothing:antialiased;
+}
+::selection{ background:var(--teal-s); color:var(--ink); }
+h1,h2,h3,h4{ font-family:var(--f-d); color:var(--ink); margin:0; line-height:1.4; font-weight:700; }
+p{ margin:0 0 1.15em; }
+button{ font-family:inherit; color:inherit; }
+.num{ font-family:var(--f-m); font-variant-numeric:tabular-nums; }
+strong,b{ color:var(--ink); font-weight:600; }
+
+/* ══════════ LAYOUT ══════════ */
+.wrap{ padding-left:var(--rail); }
+.sec{ max-width:1000px; margin:0 auto; padding:104px 32px; }
+.sec + .sec{ border-top:1px solid var(--line); }
+.sec--mist{ background:var(--mist); max-width:none; }
+.sec--mist > .inner{ max-width:1000px; margin:0 auto; }
+
+.eyebrow{
+  font-family:var(--f-m); font-size:12px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--teal); margin-bottom:16px; display:flex; align-items:center; gap:11px; font-weight:600;
+}
+.eyebrow::before{ content:""; width:22px; height:2px; background:var(--teal); border-radius:2px; }
+.sec h2{ font-size:clamp(29px,4.2vw,42px); letter-spacing:-.02em; margin-bottom:16px; }
+.lead{ font-size:19px; line-height:1.85; color:var(--body); max-width:60ch; }
+.lead b{ box-shadow:inset 0 -.5em 0 var(--amber-s); }
+.prose{ max-width:62ch; }
+.prose p{ margin-bottom:1.3em; }
+.hr{ height:1px; background:var(--line); margin:44px 0; border:0; }
+
+/* ══════════ RAIL ══════════ */
+.rail{
+  position:fixed; inset:0 auto 0 0; width:var(--rail); z-index:60;
+  background:var(--paper); border-right:1px solid var(--line);
+  padding:30px 20px; display:flex; flex-direction:column; gap:20px;
+}
+.rail-brand{ font-family:var(--f-d); font-weight:700; font-size:15px; color:var(--ink); line-height:1.45; }
+.rail-brand span{ display:block; font-family:var(--f-m); font-size:10px; letter-spacing:.14em; color:var(--muted); font-weight:500; margin-top:6px; }
+.rail-nav{ display:flex; flex-direction:column; gap:2px; flex:1; overflow:auto; margin:0 -6px; padding:0 6px; }
+.rail-nav::-webkit-scrollbar{ width:0; }
+.rl{
+  display:flex; align-items:center; gap:12px; width:100%; padding:9px 12px; border:0; cursor:pointer;
+  background:transparent; border-radius:var(--r-s); color:var(--muted); font-size:14.5px; transition:.2s;
+}
+.rl b{ font-family:var(--f-m); font-size:11px; font-weight:500; opacity:.65; }
+.rl span{ flex:1; text-align:left; }
+.rl:hover{ background:var(--mist); color:var(--ink); }
+.rl.on{ background:var(--teal); color:#fff; font-weight:600; }
+.rl.on b{ opacity:.7; }
+
+.gauge{ border-top:1px solid var(--line); padding-top:18px; }
+.gauge-top{ display:flex; justify-content:space-between; align-items:baseline; font-size:12.5px; color:var(--muted); margin-bottom:9px; }
+.gauge-val{ font-family:var(--f-m); font-size:16px; font-weight:600; color:var(--teal); }
+.gauge-bar{ height:8px; border-radius:99px; background:var(--mist-2); overflow:hidden; }
+.gauge-fill{ height:100%; width:0; border-radius:99px; background:linear-gradient(90deg,var(--indigo),var(--teal)); transition:width .7s cubic-bezier(.2,.8,.2,1); }
+.gauge-note{ font-size:12px; color:var(--muted); line-height:1.6; margin-top:9px; }
+.snd{
+  display:flex; align-items:center; gap:9px; font-size:13px; padding:8px 14px; cursor:pointer;
+  border:1px solid var(--line); border-radius:99px; background:var(--paper); color:var(--muted); transition:.2s;
+}
+.snd:hover{ border-color:var(--line-2); color:var(--ink); }
+.snd.on{ color:var(--teal); border-color:var(--teal); background:var(--teal-s); }
+
+/* ══════════ BUTTONS ══════════ */
+.btn{
+  display:inline-flex; align-items:center; gap:9px; padding:14px 24px; border-radius:99px;
+  border:1px solid var(--line-2); background:var(--paper); cursor:pointer; font-size:15.5px;
+  font-weight:500; color:var(--ink); transition:.2s; text-decoration:none;
+}
+.btn:hover{ border-color:var(--ink); transform:translateY(-1px); }
+.btn--go{ background:var(--ink); color:#fff; border-color:var(--ink); font-weight:600; }
+.btn--go:hover{ background:#000; box-shadow:var(--sh-2); }
+.btn--sm{ padding:10px 18px; font-size:14px; }
+.btn:focus-visible,.rl:focus-visible,.tab:focus-visible,.chip:focus-visible,.opt:focus-visible{ outline:2px solid var(--indigo); outline-offset:3px; }
+
+/* ══════════ HERO ══════════ */
+.hero{
+  display:grid; grid-template-columns:1.02fr .98fr; gap:48px; align-items:center;
+  max-width:1160px; margin:0 auto; padding:70px 32px 40px; min-height:88svh;
+}
+.tagline{
+  display:inline-flex; align-items:center; gap:9px; font-size:13px; color:var(--body);
+  border:1px solid var(--line); background:var(--mist); border-radius:99px; padding:7px 16px; margin-bottom:26px;
+}
+.dot{ width:7px; height:7px; border-radius:99px; background:var(--teal); }
+.hero h1{ font-size:clamp(36px,5.4vw,60px); line-height:1.16; letter-spacing:-.03em; }
+.hero h1 em{ font-style:normal; color:var(--teal); }
+.hero-sub{ font-size:19px; line-height:1.85; margin:24px 0 32px; max-width:44ch; }
+.hero-cta{ display:flex; gap:12px; flex-wrap:wrap; }
+.stage{ position:relative; aspect-ratio:.86; min-height:420px; }
+.stage canvas{ position:absolute; inset:0; width:100%; height:100%; display:block; cursor:grab; touch-action:pan-y; }
+.stage canvas:active{ cursor:grabbing; }
+.stage-hint{
+  position:absolute; bottom:0; left:50%; transform:translateX(-50%); white-space:nowrap;
+  font-family:var(--f-m); font-size:11px; letter-spacing:.12em; color:var(--muted); text-transform:uppercase;
+  background:var(--paper); padding:5px 14px; border-radius:99px; border:1px solid var(--line);
+}
+
+/* ══════════ STATS ══════════ */
+.stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:var(--r-l); overflow:hidden; margin-top:40px; }
+.stat{ background:var(--paper); padding:30px 26px; }
+.stat-n{ font-family:var(--f-m); font-size:34px; font-weight:600; color:var(--rose); line-height:1.2; letter-spacing:-.02em; }
+.stat-l{ font-size:15.5px; line-height:1.7; margin-top:8px; }
+.stat-s{ font-size:12.5px; color:var(--muted); margin-top:12px; line-height:1.55; }
+
+/* ══════════ CARDS ══════════ */
+.card{ background:var(--paper); border:1px solid var(--line); border-radius:var(--r-l); padding:32px; box-shadow:var(--sh-1); }
+.grid2{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.card h3{ font-size:21px; margin-bottom:10px; }
+.tagsm{ font-family:var(--f-m); font-size:11px; letter-spacing:.14em; text-transform:uppercase; font-weight:600; }
+
+.pills{ display:flex; flex-wrap:wrap; gap:9px; padding:0; margin:0; }
+.pills li{ list-style:none; font-size:15px; padding:8px 16px; border-radius:99px; background:var(--mist); border:1px solid var(--line); color:var(--body); }
+
+.note{ border-radius:var(--r-m); padding:22px 24px; font-size:16px; line-height:1.8; }
+.note b{ display:block; margin-bottom:4px; }
+.note--teal{ background:var(--teal-s); border:1px solid #C6E8E2; color:#0A5A52; }
+.note--teal b{ color:#0A5A52; }
+.note--amber{ background:var(--amber-s); border:1px solid #F0DFBC; color:#7A4E08; }
+.note--amber b{ color:#7A4E08; }
+.note--rose{ background:var(--rose-s); border:1px solid #F5D2D8; color:#8E2337; }
+.note--rose b{ color:#8E2337; }
+
+/* ══════════ DIAL ══════════ */
+.dial{ display:grid; grid-template-columns:.82fr 1.18fr; gap:36px; align-items:center; }
+.dial-stage{ position:relative; aspect-ratio:1; background:var(--mist); border-radius:var(--r-l); border:1px solid var(--line); }
+.dial-stage canvas{ position:absolute; inset:0; width:100%; height:100%; display:block; }
+.zone{ display:inline-flex; align-items:center; gap:8px; font-family:var(--f-m); font-size:11.5px; letter-spacing:.14em; padding:6px 14px; border-radius:99px; text-transform:uppercase; font-weight:600; }
+.dial h3{ font-size:25px; margin:14px 0 8px; }
+.dial-text{ min-height:5.6em; font-size:16.5px; }
+.slider{ -webkit-appearance:none; appearance:none; width:100%; height:8px; border-radius:99px; outline:none; margin:24px 0 10px;
+  background:linear-gradient(90deg,#8FA8D8 0%,var(--teal) 34%,#E0A93C 66%,var(--rose) 100%); }
+.slider::-webkit-slider-thumb{ -webkit-appearance:none; width:28px; height:28px; border-radius:99px; background:#fff; border:1px solid var(--line-2); box-shadow:var(--sh-2); cursor:pointer; }
+.slider::-moz-range-thumb{ width:26px; height:26px; border-radius:99px; background:#fff; border:1px solid var(--line-2); box-shadow:var(--sh-2); cursor:pointer; }
+.dial-lb{ display:flex; justify-content:space-between; font-family:var(--f-m); font-size:11px; letter-spacing:.08em; color:var(--muted); text-transform:uppercase; }
+
+/* ══════════ ACCORDION สาเหตุ ══════════ */
+.acc{ border:1px solid var(--line); border-radius:var(--r-m); background:var(--paper); margin-bottom:12px; overflow:hidden; transition:.25s; }
+.acc:hover{ border-color:var(--line-2); }
+.acc.on{ border-color:var(--indigo); box-shadow:var(--sh-1); }
+.acc-h{ display:flex; align-items:center; gap:16px; width:100%; padding:22px 26px; border:0; background:none; cursor:pointer; text-align:left; }
+.acc-n{ font-family:var(--f-m); font-size:13px; font-weight:600; color:var(--indigo); background:var(--indigo-s); width:34px; height:34px; border-radius:99px; display:flex; align-items:center; justify-content:center; flex:0 0 auto; }
+.acc-t{ flex:1; font-family:var(--f-d); font-weight:600; font-size:18.5px; color:var(--ink); }
+.acc-x{ font-family:var(--f-m); font-size:20px; color:var(--muted); transition:.3s; }
+.acc.on .acc-x{ transform:rotate(45deg); color:var(--indigo); }
+.acc-b{ max-height:0; overflow:hidden; transition:max-height .45s cubic-bezier(.2,.8,.2,1); }
+.acc.on .acc-b{ max-height:520px; }
+.acc-in{ padding:0 26px 26px 76px; }
+.acc-in ul{ padding-left:20px; margin:0 0 12px; }
+.acc-in li{ margin-bottom:8px; font-size:16px; }
+.src{ font-size:13px; color:var(--muted); }
+
+/* ══════════ BODY MAP ══════════ */
+.bodymap{ display:grid; grid-template-columns:.85fr 1.15fr; gap:34px; align-items:stretch; }
+.body-stage{ position:relative; background:var(--mist); border:1px solid var(--line); border-radius:var(--r-l); min-height:480px; }
+.body-stage canvas{ position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:pan-y; }
+.hot-read{ font-size:16px; padding:16px 20px; border-radius:var(--r-m); background:var(--teal-s); border:1px solid #C6E8E2; color:#0A5A52; min-height:60px; }
+.tabs{ display:flex; gap:8px; flex-wrap:wrap; margin:20px 0 18px; }
+.tab{ padding:9px 17px; border-radius:99px; border:1px solid var(--line); background:var(--paper); font-size:14.5px; cursor:pointer; color:var(--muted); transition:.2s; }
+.tab:hover{ color:var(--ink); border-color:var(--line-2); }
+.tab.on{ background:var(--ink); color:#fff; border-color:var(--ink); font-weight:600; }
+
+/* ══════════ LAB ══════════ */
+.lab{ border:1px solid var(--line); border-radius:var(--r-l); background:var(--paper); overflow:hidden; box-shadow:var(--sh-1); }
+.lab-nav{ display:flex; overflow-x:auto; background:var(--mist); border-bottom:1px solid var(--line); scrollbar-width:none; }
+.lab-nav::-webkit-scrollbar{ height:0; }
+.lb{ flex:0 0 auto; display:flex; align-items:center; gap:9px; padding:18px 20px; border:0; background:none; cursor:pointer; color:var(--muted); font-size:14.5px; white-space:nowrap; border-bottom:2px solid transparent; transition:.2s; }
+.lb:hover{ color:var(--ink); }
+.lb.on{ color:var(--teal); border-bottom-color:var(--teal); background:var(--paper); font-weight:600; }
+.lb i{ font-style:normal; font-size:17px; }
+.lb-done{ width:6px; height:6px; border-radius:99px; background:var(--teal); }
+.pane{ display:none; padding:38px; }
+.pane.on{ display:block; animation:fade .4s ease; }
+@keyframes fade{ from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none} }
+.pane h3{ font-size:25px; margin-bottom:8px; }
+.pane-sub{ font-size:16.5px; color:var(--body); margin-bottom:28px; max-width:62ch; }
+
+.steps{ counter-reset:s; padding:0; margin:0 0 24px; }
+.steps li{ list-style:none; counter-increment:s; position:relative; padding-left:44px; margin-bottom:16px; font-size:16.5px; line-height:1.75; }
+.steps li::before{
+  content:counter(s); position:absolute; left:0; top:1px; width:28px; height:28px; border-radius:99px;
+  background:var(--teal-s); color:var(--teal); font-family:var(--f-m); font-size:13px; font-weight:600;
+  display:flex; align-items:center; justify-content:center;
+}
+
+.breath{ display:grid; grid-template-columns:1fr 1fr; gap:38px; align-items:center; }
+.breath-stage{ position:relative; aspect-ratio:1; max-height:380px; width:100%; margin:0 auto; background:var(--mist); border-radius:var(--r-l); border:1px solid var(--line); }
+.breath-stage canvas{ position:absolute; inset:0; width:100%; height:100%; display:block; }
+.breath-ui{ position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; padding-bottom:26px; pointer-events:none; }
+.breath-ph{ font-family:var(--f-d); font-size:22px; font-weight:600; color:var(--ink); }
+.breath-n{ font-family:var(--f-m); font-size:52px; font-weight:600; line-height:1.1; color:var(--teal); }
+.meter-row{ display:flex; align-items:center; gap:12px; margin:20px 0; font-size:15.5px; color:var(--muted); }
+.cyc{ font-family:var(--f-m); font-size:24px; color:var(--ink); font-weight:600; }
+
+.pmr{ display:grid; grid-template-columns:.85fr 1.15fr; gap:34px; }
+.pmr-stage{ position:relative; background:var(--mist); border:1px solid var(--line); border-radius:var(--r-l); min-height:440px; }
+.pmr-stage canvas{ position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:pan-y; }
+.pmr-state{ position:absolute; top:18px; left:0; right:0; text-align:center; font-family:var(--f-d); font-size:19px; font-weight:600; color:var(--ink); }
+.pmr-timer{ position:absolute; bottom:18px; left:0; right:0; text-align:center; font-family:var(--f-m); font-size:36px; font-weight:600; color:var(--indigo); }
+.pmr-list{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:22px; }
+.pmr-item{ display:flex; gap:10px; align-items:center; padding:12px 15px; border-radius:var(--r-s); border:1px solid var(--line); font-size:14.5px; color:var(--muted); cursor:pointer; transition:.22s; }
+.pmr-item b{ font-family:var(--f-m); font-size:11.5px; font-weight:500; opacity:.6; }
+.pmr-item.on{ background:var(--indigo-s); border-color:var(--indigo); color:var(--ink); font-weight:600; }
+.pmr-item.done{ color:var(--teal); border-color:#C6E8E2; background:var(--teal-s); }
+
+.zen{ display:grid; grid-template-columns:1fr 1fr; gap:38px; align-items:center; }
+.zen-pad{
+  aspect-ratio:1.2; border-radius:var(--r-l); border:1px solid var(--line); cursor:pointer; user-select:none;
+  background:radial-gradient(circle at 50% 46%, var(--indigo-s), var(--mist) 72%);
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px;
+  transition:transform .45s cubic-bezier(.2,.8,.2,1), background .45s;
+}
+.zen-pad.inhale{ transform:scale(1.03); background:radial-gradient(circle at 50% 46%, var(--teal-s), var(--mist) 72%); }
+.zen-n{ font-family:var(--f-m); font-size:66px; font-weight:600; color:var(--ink); line-height:1; }
+.zen-t{ font-size:14.5px; color:var(--muted); }
+.zen-stars{ font-size:19px; letter-spacing:4px; color:var(--indigo); min-height:30px; }
+
+.paper-wrap{ position:relative; }
+.write-area{
+  width:100%; min-height:210px; resize:vertical; padding:24px 26px; font-family:var(--f-b); font-size:16.5px;
+  line-height:34px; color:#2A2E3F; border-radius:var(--r-m); border:1px solid var(--line);
+  background:repeating-linear-gradient(180deg,#FEFDFA 0 33px,#E9E7DC 33px 34px); box-shadow:var(--sh-1);
+}
+.write-area:focus{ outline:2px solid var(--teal); }
+.paper-wrap.crush .write-area{ animation:crush 1.4s cubic-bezier(.6,-.2,.5,1.4) forwards; }
+@keyframes crush{
+  0%{ transform:none; opacity:1 }
+  38%{ transform:scale(.24) rotate(-16deg); border-radius:50% }
+  100%{ transform:scale(.05) rotate(80deg) translate(200px,-300px); opacity:0; border-radius:50% }
+}
+.write-done{ display:none; text-align:center; padding:44px 20px; }
+.write-done.on{ display:block; animation:fade .5s ease; }
+
+.reframe{ display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+.col-h{ font-family:var(--f-m); font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin-bottom:14px; display:flex; justify-content:space-between; font-weight:600; }
+.chip{ display:block; width:100%; text-align:left; padding:17px 20px; margin-bottom:11px; cursor:pointer; border-radius:var(--r-m); border:1px solid var(--line); background:var(--paper); font-size:16px; line-height:1.7; transition:.2s; font-family:inherit; color:var(--body); }
+.chip:hover{ border-color:var(--line-2); box-shadow:var(--sh-1); }
+.chip.bad{ border-left:3px solid var(--rose); }
+.chip.good{ border-left:3px solid var(--teal); }
+.chip.sel{ background:var(--amber-s); border-color:var(--amber); }
+.chip.matched{ opacity:.35; pointer-events:none; border-style:dashed; }
+.chip.wrong{ animation:shake .4s; }
+@keyframes shake{ 0%,100%{transform:translateX(0)} 25%{transform:translateX(-8px)} 75%{transform:translateX(8px)} }
+.score-row{ display:flex; gap:22px; align-items:center; margin-bottom:22px; font-size:15.5px; color:var(--muted); flex-wrap:wrap; }
+.combo{ font-family:var(--f-m); color:var(--amber); font-size:19px; font-weight:600; }
+
+.pomo{ display:grid; grid-template-columns:.8fr 1.2fr; gap:36px; align-items:center; }
+.pomo-ring{ position:relative; aspect-ratio:1; max-width:270px; width:100%; margin:0 auto; }
+.pomo-ring svg{ width:100%; height:100%; transform:rotate(-90deg); }
+.pomo-ring .tr{ fill:none; stroke:var(--mist-2); stroke-width:10; }
+.pomo-ring .pr{ fill:none; stroke:var(--amber); stroke-width:10; stroke-linecap:round; transition:stroke-dashoffset 1s linear, stroke .4s; }
+.pomo-c{ position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.pomo-t{ font-family:var(--f-m); font-size:44px; font-weight:600; color:var(--ink); line-height:1; }
+.pomo-l{ font-size:13.5px; color:var(--muted); margin-top:8px; }
+.plan-row{ display:flex; gap:9px; }
+.plan-in{ flex:1; padding:13px 17px; border-radius:var(--r-s); border:1px solid var(--line); background:var(--paper); font-family:inherit; font-size:15.5px; color:var(--ink); }
+.plan-in:focus{ outline:2px solid var(--teal); }
+.plan-list{ padding:0; margin:16px 0 0; max-height:200px; overflow:auto; }
+.plan-list li{ list-style:none; display:flex; align-items:center; gap:12px; padding:12px 14px; border-radius:var(--r-s); background:var(--mist); margin-bottom:8px; font-size:15.5px; }
+.plan-list li span{ flex:1; }
+.plan-list li.done span{ text-decoration:line-through; color:var(--muted); }
+.tick{ width:23px; height:23px; border-radius:7px; border:1.5px solid var(--line-2); background:var(--paper); cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:13px; color:var(--teal); flex:0 0 auto; }
+.x{ background:none; border:0; color:var(--muted); cursor:pointer; font-size:18px; line-height:1; }
+
+.checks{ display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; }
+.chk{ display:flex; gap:15px; align-items:flex-start; padding:20px; border-radius:var(--r-m); border:1px solid var(--line); background:var(--paper); cursor:pointer; transition:.22s; text-align:left; width:100%; }
+.chk:hover{ border-color:var(--line-2); }
+.chk.on{ background:var(--teal-s); border-color:#C6E8E2; }
+.chk-box{ width:25px; height:25px; border-radius:8px; border:1.5px solid var(--line-2); background:var(--paper); flex:0 0 auto; display:flex; align-items:center; justify-content:center; font-size:14px; color:#fff; margin-top:2px; transition:.2s; }
+.chk.on .chk-box{ background:var(--teal); border-color:var(--teal); }
+.chk b{ display:block; font-family:var(--f-d); font-size:16px; }
+.chk small{ display:block; font-size:14px; color:var(--muted); line-height:1.65; margin-top:4px; }
+
+.hotline{ border-radius:var(--r-l); padding:30px; background:var(--amber-s); border:1px solid #F0DFBC; }
+.hotline-n{ font-family:var(--f-m); font-size:48px; font-weight:600; color:var(--amber); line-height:1.1; letter-spacing:-.02em; }
+
+/* ══════════ ST-5 ══════════ */
+.q{ padding:24px 0; border-bottom:1px solid var(--line); }
+.q:last-of-type{ border-bottom:0; }
+.q-t{ font-size:17.5px; color:var(--ink); margin-bottom:16px; display:flex; gap:14px; font-weight:500; }
+.q-t b{ font-family:var(--f-m); color:var(--muted); font-size:13.5px; font-weight:500; }
+.opts{ display:flex; gap:9px; flex-wrap:wrap; }
+.opt{ padding:10px 18px; border-radius:99px; border:1px solid var(--line); background:var(--paper); font-size:14.5px; cursor:pointer; color:var(--muted); transition:.2s; }
+.opt:hover{ color:var(--ink); border-color:var(--line-2); }
+.opt.on{ background:var(--indigo); border-color:var(--indigo); color:#fff; font-weight:600; }
+.st5-out{ display:none; margin-top:28px; padding:30px; border-radius:var(--r-l); border:1px solid var(--line); background:var(--mist); }
+.st5-out.on{ display:block; animation:fade .45s ease; }
+.st5-score{ font-family:var(--f-m); font-size:50px; font-weight:600; line-height:1; }
+.st5-lv{ font-family:var(--f-d); font-size:25px; font-weight:700; margin:8px 0 10px; }
+
+/* ══════════ QUIZ ══════════ */
+.quiz{ border:1px solid var(--line); border-radius:var(--r-l); overflow:hidden; background:var(--paper); box-shadow:var(--sh-1); }
+.quiz-top{ display:grid; grid-template-columns:.85fr 1.15fr; }
+.quiz-stage{ position:relative; background:var(--mist); border-right:1px solid var(--line); min-height:360px; }
+.quiz-stage canvas{ position:absolute; inset:0; width:100%; height:100%; display:block; }
+.hp{ position:absolute; top:22px; left:26px; right:26px; }
+.hp-l{ display:flex; justify-content:space-between; font-family:var(--f-m); font-size:11.5px; letter-spacing:.12em; color:var(--muted); text-transform:uppercase; margin-bottom:8px; font-weight:600; }
+.hp-bar{ height:8px; border-radius:99px; background:var(--mist-2); overflow:hidden; }
+.hp-fill{ height:100%; width:100%; background:linear-gradient(90deg,var(--rose),var(--amber)); transition:width .6s cubic-bezier(.2,.8,.2,1); }
+.fx{ position:absolute; left:50%; top:44%; transform:translate(-50%,-50%); font-family:var(--f-d); font-weight:700; font-size:34px; opacity:0; pointer-events:none; }
+.fx.go{ animation:pop 1s ease forwards; }
+@keyframes pop{ 0%{opacity:0; transform:translate(-50%,-50%) scale(.6)} 25%{opacity:1; transform:translate(-50%,-50%) scale(1.1)} 100%{opacity:0; transform:translate(-50%,-140%) scale(1)} }
+.quiz-q{ padding:34px; display:flex; flex-direction:column; }
+.quiz-meta{ display:flex; justify-content:space-between; font-family:var(--f-m); font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:16px; font-weight:600; }
+.quiz-qt{ font-family:var(--f-d); font-size:21px; font-weight:600; color:var(--ink); line-height:1.55; margin-bottom:20px; }
+.ans{ display:block; width:100%; text-align:left; padding:15px 19px; margin-bottom:10px; border-radius:var(--r-m); border:1px solid var(--line); background:var(--paper); font-size:15.5px; line-height:1.65; cursor:pointer; transition:.2s; font-family:inherit; color:var(--body); }
+.ans:hover:not(:disabled){ border-color:var(--line-2); background:var(--mist); }
+.ans:disabled{ cursor:default; }
+.ans.right{ background:var(--teal-s); border-color:var(--teal); color:#0A5A52; }
+.ans.wrong{ background:var(--rose-s); border-color:var(--rose); color:#8E2337; }
+.quiz-fb{ font-size:15.5px; line-height:1.75; min-height:3.6em; margin-top:8px; color:var(--body); }
+.quiz-end{ display:none; padding:52px 32px; text-align:center; }
+.quiz-end.on{ display:block; animation:fade .5s ease; }
+
+/* ══════════ สรุป ══════════ */
+.three{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+.pillar{ border:1px solid var(--line); border-radius:var(--r-l); padding:30px; background:var(--paper); }
+.pillar-ic{ width:48px; height:48px; border-radius:14px; display:flex; align-items:center; justify-content:center; font-size:24px; margin-bottom:16px; }
+.pillar h3{ font-size:21px; margin-bottom:12px; }
+.pillar ul{ padding-left:20px; margin:0; }
+.pillar li{ margin-bottom:9px; font-size:16px; }
+
+details.tch{ border:1px solid var(--line); border-radius:var(--r-m); padding:0 26px; margin-bottom:12px; background:var(--paper); }
+details.tch summary{ cursor:pointer; padding:22px 0; font-family:var(--f-d); font-weight:600; font-size:17px; color:var(--ink); list-style:none; display:flex; justify-content:space-between; align-items:center; }
+details.tch summary::-webkit-details-marker{ display:none; }
+details.tch summary::after{ content:"+"; font-family:var(--f-m); font-size:20px; color:var(--muted); }
+details.tch[open] summary::after{ content:"–"; color:var(--teal); }
+details.tch .db{ border-top:1px solid var(--line); padding:22px 0; font-size:16px; }
+.refs{ padding-left:22px; margin:0; font-size:14.5px; color:var(--body); line-height:1.85; }
+.refs li{ margin-bottom:12px; }
+
+footer{ border-top:1px solid var(--line); background:var(--mist); padding:44px 32px 60px; text-align:center; color:var(--muted); font-size:14px; }
+
+.toast{ position:fixed; left:50%; bottom:30px; transform:translate(-50%,150%); z-index:200; background:var(--ink); color:#fff; font-weight:500; padding:14px 26px; border-radius:99px; box-shadow:var(--sh-2); transition:transform .45s cubic-bezier(.2,.8,.2,1); font-size:15px; }
+.toast.on{ transform:translate(-50%,0); }
+
+.reveal{ opacity:0; transform:translateY(20px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+.reveal.in{ opacity:1; transform:none; }
+
+/* ══════════ RESPONSIVE ══════════ */
+@media (max-width:1060px){
+  :root{ --rail:0px; }
+  .wrap{ padding-left:0; padding-top:62px; }
+  .rail{ inset:0 0 auto 0; width:auto; height:62px; flex-direction:row; align-items:center; gap:14px; padding:0 16px; border-right:0; border-bottom:1px solid var(--line); }
+  .rail-brand span,.gauge-note,.snd span{ display:none; }
+  .rail-brand{ font-size:13.5px; line-height:1.3; max-width:132px; flex:0 0 auto; }
+  .rail-nav{ flex-direction:row; overflow-x:auto; gap:6px; flex:1; margin:0; padding:0; align-items:center; }
+  .rl{ width:auto; flex:0 0 auto; padding:8px 13px; font-size:13px; }
+  .rl span{ display:none; }
+  .rl.on span{ display:inline; }
+  .gauge{ border-top:0; padding-top:0; width:70px; flex:0 0 auto; }
+  .gauge-top{ margin-bottom:5px; }
+  .gauge-top>span:first-child{ display:none; }
+  .snd{ padding:8px 11px; }
+  .hero{ grid-template-columns:1fr; gap:28px; padding:34px 22px 20px; min-height:auto; }
+  .stage{ order:-1; min-height:360px; max-width:420px; margin:0 auto; width:100%; }
+  .sec{ padding:66px 22px; }
+  .dial,.bodymap,.breath,.pmr,.zen,.pomo,.reframe,.grid2,.quiz-top,.three,.stats{ grid-template-columns:1fr; }
+  .quiz-stage{ border-right:0; border-bottom:1px solid var(--line); }
+  .pane{ padding:26px 20px; }
+  .card{ padding:24px; }
+  .acc-in{ padding-left:26px; }
+  .dial-stage{ max-width:320px; margin:0 auto; width:100%; }
+}
+@media (max-width:540px){
+  body{ font-size:16.5px; }
+  .pmr-list{ grid-template-columns:1fr; }
+  .hero-cta .btn{ width:100%; justify-content:center; }
+  .breath-n{ font-size:42px; }
+  .zen-n{ font-size:54px; }
+}
+@media (prefers-reduced-motion:reduce){
+  *{ animation-duration:.01ms !important; transition-duration:.15s !important; }
+  html{ scroll-behavior:auto; }
+  .reveal{ opacity:1; transform:none; }
+}
+@media print{
+  .rail,.stage,.lab-nav,.quiz,.toast,.dial-stage,.body-stage,.pmr-stage{ display:none !important; }
+  .wrap{ padding:0 }
+  .pane{ display:block !important }
+}
+</style>
+</head>
+<body>
+
+<nav class="rail" aria-label="เมนูบทเรียน">
+  <div class="rail-brand">รับมือความเครียดก่อนสอบ<span>วพบ.นนทบุรี · สุขภาพจิตศึกษา</span></div>
+  <div class="rail-nav" id="railNav"></div>
+  <div class="gauge">
+    <div class="gauge-top"><span>พลังใจที่สะสมได้</span><span class="gauge-val" id="gaugeVal">0%</span></div>
+    <div class="gauge-bar"><div class="gauge-fill" id="gaugeFill"></div></div>
+    <div class="gauge-note" id="gaugeNote">ฝึกในห้องฝึกเพื่อสะสมพลังใจ</div>
+  </div>
+  <button class="snd" id="sndBtn" aria-pressed="false"><i>🔇</i><span>เสียงนำจังหวะ: ปิด</span></button>
+</nav>
+
+<div class="wrap">
+
+<!-- ═════ 1 · HERO ═════ -->
+<section id="s1">
+  <div class="hero">
+    <div>
+      <div class="tagline"><span class="dot"></span> วิทยาลัยพยาบาลบรมราชชนนี จังหวัดนนทบุรี</div>
+      <h1>ความเครียดก่อนสอบ<br>ไม่ใช่ศัตรู<br><em>แต่ต้องปรับให้พอดี</em></h1>
+      <p class="hero-sub">เครียดน้อยไปก็ไม่ตื่นตัว เครียดมากไปก็อ่านไม่เข้าหัว บทเรียนนี้พาคุณหาจุดพอดี แล้วฝึก 7 เทคนิคจนใช้ได้จริงในห้องสอบ</p>
+      <div class="hero-cta">
+        <button class="btn btn--go" data-go="s2">เริ่มเรียนรู้</button>
+        <button class="btn" data-go="s6">ข้ามไปฝึกหายใจ</button>
+      </div>
+    </div>
+    <div class="stage">
+      <canvas id="figHero" role="img" aria-label="หุ่นจำลองร่างกายสามมิติ ลากเพื่อหมุนดูรอบตัว"></canvas>
+      <div class="stage-hint">ลากเพื่อหมุน</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════ 2 · ทำไมต้องสนใจ ═════ -->
+<section class="sec sec--mist" id="s2">
+ <div class="inner">
+  <div class="reveal">
+    <div class="eyebrow">01 — สถานการณ์</div>
+    <h2>เรื่องนี้ใหญ่กว่าที่คิด</h2>
+    <p class="lead">การตื่นเต้นก่อนสอบเป็นเรื่องปกติของทุกคน แต่งานวิจัยในประเทศไทยชี้ว่า <b>ความเครียดของผู้เรียนไทยอยู่ในระดับที่ต้องดูแลจริงจัง</b></p>
+  </div>
+  <div class="stats reveal">
+    <div class="stat">
+      <div class="stat-n">46.80%</div>
+      <div class="stat-l">นักเรียน ม.6 ที่เตรียมเข้ามหาวิทยาลัย มีความเครียดระดับมากที่สุด</div>
+      <div class="stat-s">ธวัชชัย เอกสันติ และคณะ, 2566</div>
+    </div>
+    <div class="stat">
+      <div class="stat-n">53.3%</div>
+      <div class="stat-l">นักศึกษาปริญญาตรี มีความเครียดอยู่ในระดับสูง</div>
+      <div class="stat-s">ไกรยุทธ สันตา และคณะ, 2568</div>
+    </div>
+    <div class="stat">
+      <div class="stat-n">21.4%</div>
+      <div class="stat-l">ผู้เตรียมสอบเข้ามหาวิทยาลัย มีภาวะซึมเศร้าระดับที่มีความสำคัญทางคลินิก</div>
+      <div class="stat-s">สุภาวดี เลิศสำราญ และสุจิตรา อู่รัตนมณี, 2560</div>
+    </div>
+  </div>
+  <div class="note note--teal reveal" style="margin-top:26px">
+    <b>สรุปสั้น</b>
+    การเตรียมสอบที่ดีไม่ใช่แค่อ่านหนังสือให้มาก แต่ต้องรู้จักจัดการความเครียดของตัวเองควบคู่กันไปด้วย
+  </div>
+ </div>
+</section>
+
+<!-- ═════ 3 · ความหมาย ═════ -->
+<section class="sec" id="s3">
+  <div class="reveal">
+    <div class="eyebrow">02 — ความหมาย</div>
+    <h2>ความเครียดก่อนสอบคืออะไร</h2>
+    <div class="prose" style="font-size:17.5px">
+      <p><b>ความเครียด (Stress)</b> คือภาวะของอารมณ์หรือความรู้สึกที่เกิดขึ้นเมื่อต้องเผชิญสถานการณ์ที่กดดัน ทำให้ไม่สบายใจ วิตกกังวล และเกิดการเปลี่ยนแปลงทั้งทางร่างกาย จิตใจ และพฤติกรรม <span class="src">(กรมสุขภาพจิต, 2565)</span></p>
+      <p>เมื่อสถานการณ์นั้นคือ <b>การถูกประเมินผล</b> — สอบกลางภาค ปลายภาค สอบ Lab สอบหัวข้อวิทยานิพนธ์ หรือสอบคัดเลือกเข้าศึกษาต่อ — เราเรียกว่า <b>ความวิตกกังวลในการสอบ (Test anxiety)</b> ซึ่งมี 2 องค์ประกอบ</p>
+    </div>
+  </div>
+
+  <div class="grid2 reveal" style="margin-top:34px">
+    <div class="card">
+      <div class="tagsm" style="color:var(--indigo)">องค์ประกอบที่ 1</div>
+      <h3 style="margin-top:8px">ด้านความคิด · Worry</h3>
+      <p style="font-size:16px">ความกังวลที่วนอยู่ในหัวก่อนถึงวันสอบ</p>
+      <ul class="pills">
+        <li>กลัวทำข้อสอบไม่ได้</li><li>กลัวสอบตก</li><li>กลัวพ่อแม่ผิดหวัง</li><li>เปรียบเทียบตัวเองกับเพื่อน</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="tagsm" style="color:var(--rose)">องค์ประกอบที่ 2</div>
+      <h3 style="margin-top:8px">ด้านอารมณ์และร่างกาย · Emotionality</h3>
+      <p style="font-size:16px">ร่างกายตอบสนองก่อนที่เราจะทันรู้ตัว</p>
+      <ul class="pills">
+        <li>ใจสั่น</li><li>มือสั่น มือเย็น</li><li>เหงื่อออก</li><li>ปวดท้อง คลื่นไส้</li><li>หายใจไม่อิ่ม</li>
+      </ul>
+      <p class="src" style="margin:14px 0 0">ขวัญตา พันมหา และคณะ, 2565</p>
+    </div>
+  </div>
+
+  <hr class="hr">
+
+  <div class="reveal">
+    <h2 style="font-size:clamp(24px,3.2vw,32px)">แล้วเท่าไหร่ถึงเรียกว่า “พอดี”</h2>
+    <p class="lead" style="font-size:17.5px; margin-bottom:6px">ลองเลื่อนแถบด้านล่างดู แล้วสังเกตว่าประสิทธิภาพการทำข้อสอบเปลี่ยนไปอย่างไร</p>
+  </div>
+  <div class="card reveal" style="margin-top:26px">
+    <div class="dial">
+      <div class="dial-stage"><canvas id="orbDial" role="img" aria-label="ทรงกลมแสดงระดับความเครียด"></canvas></div>
+      <div>
+        <span class="zone" id="dialZone">EUSTRESS</span>
+        <h3 id="dialTitle">กำลังพอดี</h3>
+        <p class="dial-text" id="dialText">ตื่นตัว มีวินัยในการทบทวน จดจ่อกับหนังสือได้นาน นี่คือระดับที่เราอยากรักษาไว้</p>
+        <input type="range" class="slider" id="dialRange" min="0" max="100" value="42" aria-label="ระดับความเครียด">
+        <div class="dial-lb"><span>ไม่ตื่นตัว</span><span>พอเหมาะ</span><span>ท่วมท้น</span></div>
+        <canvas id="curve" height="140" style="width:100%; height:140px; margin-top:22px"></canvas>
+      </div>
+    </div>
+  </div>
+  <div class="note note--amber reveal" style="margin-top:22px">
+    <b>เป้าหมายของบทเรียนนี้</b>
+    ไม่ใช่การกำจัดความเครียดให้หมดไป แต่คือการรักษาระดับให้พอเหมาะและควบคุมได้
+  </div>
+</section>
+
+<!-- ═════ 4 · สาเหตุ ═════ -->
+<section class="sec sec--mist" id="s4">
+ <div class="inner">
+  <div class="reveal">
+    <div class="eyebrow">03 — สาเหตุ</div>
+    <h2>5 ต้นทางของความเครียด</h2>
+    <p class="lead">แตะแต่ละหัวข้อเพื่อดูรายละเอียด — รู้ต้นทางแล้วจะเลือกเครื่องมือได้ตรงจุดขึ้น</p>
+  </div>
+  <div class="reveal" id="causes" style="margin-top:34px"></div>
+ </div>
+</section>
+
+<!-- ═════ 5 · ผลกระทบ ═════ -->
+<section class="sec" id="s5">
+  <div class="reveal">
+    <div class="eyebrow">04 — ผลกระทบ</div>
+    <h2>ความเครียดไปลงที่ไหนบ้าง</h2>
+    <p class="lead">ลากหุ่นเพื่อหมุนดูรอบตัว แล้วแตะจุดสีเหลืองเพื่อดูอาการที่พบบ่อยในจุดนั้น</p>
+  </div>
+  <div class="bodymap reveal" style="margin-top:34px">
+    <div class="body-stage">
+      <canvas id="figBody" role="img" aria-label="หุ่นจำลองร่างกาย แตะจุดเพื่อดูอาการ"></canvas>
+      <div class="stage-hint">ลากเพื่อหมุน · แตะจุดสีเหลือง</div>
+    </div>
+    <div>
+      <div class="hot-read" id="hotRead">แตะจุดใดจุดหนึ่งบนหุ่นเพื่อดูอาการ</div>
+      <div class="tabs" id="impactTabs"></div>
+      <ul class="pills" id="impactList"></ul>
+      <div class="note note--rose" style="margin-top:24px">
+        <b>สัญญาณที่ต้องรีบขอความช่วยเหลือ</b>
+        เครียดสูงต่อเนื่อง นอนไม่หลับหลายคืน แยกตัวจากคนรอบข้าง หรือมีความคิดทำร้ายตนเอง — โทรสายด่วนสุขภาพจิต <b>1323</b> ได้ตลอด 24 ชั่วโมง
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════ 6 · ห้องฝึก ═════ -->
+<section class="sec sec--mist" id="s6">
+ <div class="inner">
+  <div class="reveal">
+    <div class="eyebrow">05 — ลงมือทำ</div>
+    <h2>ห้องฝึก 7 เทคนิค</h2>
+    <p class="lead">ทุกเทคนิคทำตามได้ทันที ไม่ต้องเตรียมอุปกรณ์ ฝึกครบหนึ่งอย่างจะได้พลังใจสะสมที่แถบด้านข้าง</p>
+  </div>
+
+  <div class="lab reveal" style="margin-top:34px">
+    <div class="lab-nav" id="labNav"></div>
+
+    <!-- 1 หายใจ -->
+    <div class="pane on" data-pane="0">
+      <h3>1 · ฝึกหายใจคลายเครียด 4-4-8</h3>
+      <p class="pane-sub">หายใจถูกวิธี หัวใจจะเต้นช้าลงและสมองได้รับออกซิเจนมากขึ้น ทำได้ทั้งตอนอ่านหนังสือ ก่อนเข้าห้องสอบ และขณะนั่งอยู่ในห้องสอบ</p>
+      <div class="breath">
+        <div class="breath-stage">
+          <canvas id="orbBreath" role="img" aria-label="ทรงกลมนำจังหวะการหายใจ"></canvas>
+          <div class="breath-ui">
+            <div class="breath-ph" id="brPhase">พร้อมเริ่ม</div>
+            <div class="breath-n" id="brCount">4-4-8</div>
+          </div>
+        </div>
+        <div>
+          <ol class="steps">
+            <li>นั่งท่าสบาย หลังตรง หลับตา เอามือประสานไว้ที่ท้อง</li>
+            <li>หายใจเข้าทางจมูกช้า ๆ นับ 1–4 ให้มือรู้สึกว่าท้องพองออก</li>
+            <li>กลั้นไว้ นับ 1–4 ช้า ๆ</li>
+            <li>ผ่อนลมออกทางปาก นับ 1–8 ไล่ลมให้หมด สังเกตว่าหน้าท้องแฟบลง</li>
+          </ol>
+          <div class="note note--teal">
+            <b>หัวใจสำคัญ</b>
+            ช่วงหายใจออกต้องนานกว่าช่วงหายใจเข้าเสมอ นั่นคือสัญญาณที่บอกร่างกายว่าปลอดภัยแล้ว
+          </div>
+          <div class="meter-row"><span>ครบแล้ว</span><span class="cyc" id="brCycles">0</span><span>/ 5 รอบ</span></div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap">
+            <button class="btn btn--go" id="brStart">เริ่มฝึกหายใจ</button>
+            <button class="btn btn--sm" id="brReset">เริ่มใหม่</button>
+          </div>
+          <p class="src" style="margin-top:18px">อีกวิธี — <b>หายใจสลับรูจมูก</b> ใช้นิ้วหัวแม่มือขวากดรูจมูกขวา หายใจเข้าออกทางรูจมูกซ้าย แล้วสลับใช้นิ้วชี้กดรูจมูกซ้าย ช่วยให้สติจดจ่อกับลมหายใจมากขึ้น</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 กล้ามเนื้อ -->
+    <div class="pane" data-pane="1">
+      <h3>2 · ผ่อนคลายกล้ามเนื้อ 10 กลุ่ม</h3>
+      <p class="pane-sub">เกร็งค้างไว้ 10 วินาที แล้วปล่อยคลาย 20 วินาที สังเกตความรู้สึกที่ต่างกันระหว่างตอนเกร็งกับตอนคลาย เหมาะกับคนที่ปวดตึงคอ บ่า ไหล่ และช่วยให้หลับง่ายขึ้นในคืนก่อนสอบ</p>
+      <div class="pmr">
+        <div class="pmr-stage">
+          <canvas id="figPmr" role="img" aria-label="หุ่นจำลองแสดงกลุ่มกล้ามเนื้อที่กำลังฝึก"></canvas>
+          <div class="pmr-state" id="pmrState">พร้อมเริ่ม</div>
+          <div class="pmr-timer" id="pmrTimer">—</div>
+        </div>
+        <div>
+          <div class="pmr-list" id="pmrList"></div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap">
+            <button class="btn btn--go" id="pmrStart">เริ่มไล่ทีละกลุ่ม</button>
+            <button class="btn btn--sm" id="pmrSkip">ข้ามกลุ่มนี้</button>
+            <button class="btn btn--sm" id="pmrStop">หยุด</button>
+          </div>
+          <p class="src" style="margin-top:16px">ระบบจับเวลาให้อัตโนมัติ ทำตามส่วนที่หุ่นไฮไลต์ไปเรื่อย ๆ จนครบทั้ง 10 กลุ่ม</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 สมาธิ -->
+    <div class="pane" data-pane="2">
+      <h3>3 · ฝึกสมาธิด้วยการนับลมหายใจ</h3>
+      <p class="pane-sub">การผ่อนคลายที่ลึกที่สุด จิตใจจะสงบและปลอดจากความคิดฟุ้งซ่าน ช่วยเพิ่มสมาธิในการอ่านหนังสือ ควรฝึกวันละ 10–15 นาที ก่อนอ่านหนังสือและก่อนนอน</p>
+      <div class="zen">
+        <div class="zen-pad" id="zenPad" role="button" tabindex="0" aria-label="แตะเพื่อนับลมหายใจ">
+          <div class="zen-n" id="zenN">1</div>
+          <div class="zen-t" id="zenT">แตะเมื่อหายใจเข้า–ออกครบหนึ่งครั้ง</div>
+          <div class="zen-stars" id="zenStars"></div>
+        </div>
+        <div>
+          <div class="tabs" id="zenLv" style="margin-top:0"></div>
+          <p id="zenGuide" style="font-size:16.5px; min-height:7em"></p>
+          <button class="btn btn--sm" id="zenReset">เริ่มนับใหม่</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 เขียนระบาย -->
+    <div class="pane" data-pane="3">
+      <h3>4 · เขียนระบายความรู้สึกก่อนสอบ</h3>
+      <p class="pane-sub">การเขียนบำบัดมีหลักฐานเชิงประจักษ์ว่าช่วยลดความวิตกกังวลในการสอบและทำให้ผลการเรียนดีขึ้น เพราะช่วยปลดภาระของความจำใช้งานที่ถูกใช้ไปกับความกังวล <span class="src">(ขวัญตา พันมหา และคณะ, 2565)</span></p>
+      <div class="paper-wrap" id="paperWrap">
+        <textarea class="write-area" id="writeArea" placeholder="ก่อนสอบราว 10 นาที เขียนออกมาให้อิสระ… กลัวอะไร กังวลเรื่องใด ไม่ต้องห่วงเรื่องภาษาหรือลายมือ เขียนเพื่อระบายเท่านั้น ไม่ต้องให้ใครอ่าน"></textarea>
+        <div style="display:flex; gap:12px; align-items:center; margin-top:18px; flex-wrap:wrap">
+          <button class="btn btn--go" id="writeGo">ปล่อยวาง แล้วทิ้งไป</button>
+          <span class="src">ข้อความอยู่ในเครื่องคุณเท่านั้น ไม่มีการบันทึกหรือส่งที่ใด</span>
+        </div>
+      </div>
+      <div class="write-done" id="writeDone">
+        <div style="font-size:44px">🕊️</div>
+        <h3 style="margin-top:12px">ปล่อยไปแล้ว</h3>
+        <p style="max-width:46ch; margin:12px auto 22px">สิ่งที่คุณเพิ่งเขียนถูกลบทิ้งเรียบร้อย ความจำใช้งานของคุณว่างพอจะไปโฟกัสกับข้อสอบแล้ว</p>
+        <button class="btn btn--sm" id="writeAgain">เขียนอีกครั้ง</button>
+      </div>
+    </div>
+
+    <!-- 5 ปรับความคิด -->
+    <div class="pane" data-pane="4">
+      <h3>5 · เกมปรับความคิดให้เป็นจริง</h3>
+      <p class="pane-sub">แตะความคิดทางลบทางซ้าย แล้วแตะความคิดที่เป็นจริงทางขวาให้ตรงกัน — ไม่ใช่การคิดบวกหลอกตัวเอง แต่คือการพูดกับตัวเองตามความจริง</p>
+      <div class="score-row">
+        <span>จับคู่ได้ <b class="combo" id="rfScore">0</b> / 5</span>
+        <span>คอมโบ <b class="combo" id="rfCombo">×1</b></span>
+        <span id="rfMsg" style="color:var(--teal)"></span>
+      </div>
+      <div class="reframe">
+        <div>
+          <div class="col-h"><span>ความคิดอัตโนมัติทางลบ</span><span>เลือกก่อน</span></div>
+          <div id="rfBad"></div>
+        </div>
+        <div>
+          <div class="col-h"><span>ความคิดที่เป็นจริง</span><span>แล้วจับคู่</span></div>
+          <div id="rfGood"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 วางแผน -->
+    <div class="pane" data-pane="5">
+      <h3>6 · วางแผนอ่านหนังสือ 25–5</h3>
+      <p class="pane-sub">การเสริมทักษะแก้ปัญหาช่วยลดความเครียดของผู้เรียนได้อย่างมีนัยสำคัญทางสถิติ <span class="src">(สุภสิสร อภิชัยวิศรุตกุล และคณะ, 2568)</span> — ซอยเนื้อหาเป็นส่วนย่อย ตั้งเป้าที่ทำได้จริง เริ่มจากหัวข้อที่ยากก่อน แล้วอ่าน 25–30 นาที พัก 5 นาที</p>
+      <div class="pomo">
+        <div>
+          <div class="pomo-ring">
+            <svg viewBox="0 0 200 200"><circle class="tr" cx="100" cy="100" r="88"></circle><circle class="pr" id="pomoArc" cx="100" cy="100" r="88" stroke-dasharray="553" stroke-dashoffset="0"></circle></svg>
+            <div class="pomo-c"><div class="pomo-t" id="pomoT">25:00</div><div class="pomo-l" id="pomoL">ช่วงอ่านหนังสือ</div></div>
+          </div>
+          <div style="display:flex; gap:10px; justify-content:center; margin-top:20px; flex-wrap:wrap">
+            <button class="btn btn--go btn--sm" id="pomoGo">เริ่มจับเวลา</button>
+            <button class="btn btn--sm" id="pomoRst">รีเซ็ต</button>
+          </div>
+        </div>
+        <div>
+          <div class="plan-row">
+            <input class="plan-in" id="planIn" placeholder="หัวข้อที่จะอ่านรอบนี้" maxlength="70">
+            <button class="btn btn--sm" id="planAdd">เพิ่ม</button>
+          </div>
+          <ul class="plan-list" id="planList"></ul>
+          <div class="note note--amber" style="margin-top:16px">
+            <b>ล่วงหน้า 1 วัน</b>
+            เตรียมอุปกรณ์ บัตรประจำตัวสอบ และตรวจสอบสถานที่สอบให้เรียบร้อย ความไม่แน่นอนคือต้นเหตุของความวิตกกังวล
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7 ดูแลตัวเอง -->
+    <div class="pane" data-pane="6">
+      <h3>7 · ดูแลพื้นฐานและขอความช่วยเหลือ</h3>
+      <p class="pane-sub">ติ๊กสิ่งที่คุณทำได้ในวันนี้ — พื้นฐานเหล่านี้คือสิ่งที่ทำให้เทคนิคอื่นทั้งหมดได้ผล</p>
+      <div class="checks" id="checks"></div>
+      <div class="grid2" style="margin-top:26px">
+        <div class="card">
+          <h3>พูดคุยกับใครสักคน</h3>
+          <p style="font-size:16px">ระบายกับเพื่อน ครอบครัว อาจารย์ที่ปรึกษา หรืออาจารย์แนะแนว และประเมินความเครียดของตัวเองอย่างสม่ำเสมอด้วยแบบประเมิน ST-5 ของกรมสุขภาพจิต</p>
+          <button class="btn btn--sm" data-go="s7">ทำแบบประเมิน ST-5</button>
+        </div>
+        <div class="hotline">
+          <div style="font-size:14px; color:#7A4E08">สายด่วนสุขภาพจิต · 24 ชั่วโมง</div>
+          <div class="hotline-n">1323</div>
+          <p style="font-size:16px; color:#7A4E08; margin:8px 0 0">ถ้าเครียดมาก นอนไม่หลับต่อเนื่อง หรือมีความคิดทำร้ายตนเอง โทรได้ทันที ไม่ต้องรอให้หนักกว่านี้</p>
+        </div>
+      </div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- ═════ 7 · ST-5 ═════ -->
+<section class="sec" id="s7">
+  <div class="reveal">
+    <div class="eyebrow">06 — ประเมินตนเอง</div>
+    <h2>แบบประเมินความเครียด ST-5</h2>
+    <p class="lead">ในระยะ 2–4 สัปดาห์ที่ผ่านมา คุณมีอาการหรือความรู้สึกต่อไปนี้บ่อยแค่ไหน</p>
+  </div>
+  <div class="card reveal" style="margin-top:30px">
+    <div id="st5Q"></div>
+    <div style="display:flex; gap:12px; margin-top:26px; flex-wrap:wrap">
+      <button class="btn btn--go" id="st5Go">ดูผลประเมิน</button>
+      <button class="btn btn--sm" id="st5Rst">ล้างคำตอบ</button>
+    </div>
+    <div class="st5-out" id="st5Out">
+      <div class="st5-score" id="st5Score">0</div>
+      <div class="st5-lv" id="st5Lv"></div>
+      <p id="st5Txt" style="font-size:16.5px"></p>
+      <div id="st5Rec"></div>
+    </div>
+    <p class="src" style="margin:20px 0 0">แบบประเมินนี้ใช้เพื่อการเรียนรู้และคัดกรองเบื้องต้น ไม่ใช่การวินิจฉัยโรค ผลลัพธ์อยู่ในเครื่องคุณเท่านั้น</p>
+  </div>
+</section>
+
+<!-- ═════ 8 · เกมทบทวน ═════ -->
+<section class="sec sec--mist" id="s8">
+ <div class="inner">
+  <div class="reveal">
+    <div class="eyebrow">07 — ทบทวน</div>
+    <h2>เกมทบทวนความรู้</h2>
+    <p class="lead">ตอบถูกหนึ่งข้อ ก้อนความเครียดจะเล็กลงหนึ่งช่วง ตอบครบ 10 ข้อแล้วดูว่าคุณทำให้มันหมดไปได้ไหม</p>
+  </div>
+  <div class="quiz reveal" style="margin-top:34px">
+    <div class="quiz-top" id="quizTop">
+      <div class="quiz-stage">
+        <canvas id="orbQuiz" role="img" aria-label="ก้อนความเครียดที่เล็กลงเมื่อตอบถูก"></canvas>
+        <div class="hp">
+          <div class="hp-l"><span>ก้อนความเครียด</span><span class="num" id="hpN">100%</span></div>
+          <div class="hp-bar"><div class="hp-fill" id="hpFill"></div></div>
+        </div>
+        <div class="fx" id="fx"></div>
+      </div>
+      <div class="quiz-q">
+        <div class="quiz-meta"><span id="qNo">ข้อ 01 / 10</span><span id="qPt">0 คะแนน</span></div>
+        <div class="quiz-qt" id="qText">—</div>
+        <div id="qAns"></div>
+        <div class="quiz-fb" id="qFb"></div>
+      </div>
+    </div>
+    <div class="quiz-end" id="quizEnd">
+      <div style="font-size:50px" id="qIc">🎉</div>
+      <h3 id="qTitle" style="font-size:28px; margin-top:12px">—</h3>
+      <p id="qMsg" style="max-width:52ch; margin:14px auto 24px"></p>
+      <button class="btn btn--go" id="qAgain">เล่นอีกครั้ง</button>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- ═════ 9 · สรุป ═════ -->
+<section class="sec" id="s9">
+  <div class="reveal">
+    <div class="eyebrow">08 — สรุป</div>
+    <h2>จำแค่ 3 ด้านนี้ก็พอ</h2>
+    <p class="lead">ความเครียดก่อนสอบเป็นเรื่องธรรมชาติ ระดับพอเหมาะเป็นแรงผลักดันให้ตื่นตัว แต่เมื่อมากเกินไปจะบั่นทอนทั้งสุขภาพกาย สุขภาพใจ และผลการสอบ</p>
+  </div>
+  <div class="three reveal" style="margin-top:34px">
+    <div class="pillar">
+      <div class="pillar-ic" style="background:var(--teal-s)">🫁</div>
+      <h3>1 · คลายกาย</h3>
+      <ul><li>ฝึกหายใจ 4-4-8</li><li>ผ่อนคลายกล้ามเนื้อ 10 กลุ่ม</li><li>ฝึกสมาธินับลมหายใจ</li></ul>
+    </div>
+    <div class="pillar">
+      <div class="pillar-ic" style="background:var(--indigo-s)">💭</div>
+      <h3>2 · จัดการใจ</h3>
+      <ul><li>เขียนระบายความรู้สึกก่อนสอบ</li><li>ปรับความคิดให้เป็นจริง</li><li>ระบายกับคนที่ไว้ใจ</li></ul>
+    </div>
+    <div class="pillar">
+      <div class="pillar-ic" style="background:var(--amber-s)">📅</div>
+      <h3>3 · จัดการชีวิต</h3>
+      <ul><li>วางแผนอ่าน 25–5</li><li>นอน 7–9 ชั่วโมง</li><li>ออกกำลังกาย 30 นาที</li><li>ขอความช่วยเหลือเมื่อจำเป็น</li></ul>
+    </div>
+  </div>
+
+  <div class="card reveal" style="margin-top:26px; text-align:center; background:var(--mist)">
+    <h3 style="font-size:25px">เมื่อจัดการความเครียดได้ เราจะเข้าห้องสอบด้วยความมั่นใจ</h3>
+    <p style="max-width:52ch; margin:12px auto 22px">ทำข้อสอบได้เต็มศักยภาพ และมีชีวิตในช่วงเตรียมสอบที่สมดุลและมีความสุขมากขึ้น</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap">
+      <button class="btn btn--go" onclick="window.print()">พิมพ์เป็นแผ่นสรุป</button>
+      <button class="btn" data-go="s6">กลับไปฝึกอีกรอบ</button>
+    </div>
+  </div>
+
+  <div class="reveal" style="margin-top:40px">
+    <details class="tch">
+      <summary>สำหรับผู้สอน — วัตถุประสงค์และการประเมินผล</summary>
+      <div class="db">
+        <p><b>วัตถุประสงค์การเรียนรู้</b><br>
+        K (Knowledge) ผู้ฟังมีความรู้ความเข้าใจเกี่ยวกับการจัดการความเครียดก่อนสอบ<br>
+        A (Attitude) ผู้ฟังตระหนักถึงความสำคัญของการจัดการความเครียดก่อนสอบ<br>
+        P (Practice) ผู้ฟังนำแนวทางปฏิบัติไปใช้ได้อย่างเหมาะสม</p>
+        <p><b>เวลา 20 นาที</b> — ขั้นนำ 3 นาที (ส่วน 1–2) · ขั้นสอน 15 นาที (ส่วน 3–6) · ขั้นสรุป 2 นาที (ส่วน 8–9)</p>
+        <p><b>การประเมินผล</b> — สังเกตพฤติกรรมความสนใจและการมีส่วนร่วม ร่วมกับการซักถามและการสาธิตย้อนกลับ เกณฑ์ผ่านคือผู้ฟังมากกว่าร้อยละ 80 สนใจ มีส่วนร่วม และสาธิตย้อนกลับเทคนิคได้ถูกต้อง</p>
+        <p style="margin-bottom:0"><b>ผู้สอน</b> นางสาวสิริวรรณ แก้วคำสอน · คณะพยาบาลศาสตร์ สถาบันพระบรมราชชนก</p>
+      </div>
+    </details>
+    <details class="tch">
+      <summary>บรรณานุกรม</summary>
+      <div class="db">
+        <ul class="refs">
+          <li>กองสุขภาพจิตสังคม กรมสุขภาพจิต. (2565). <i>คู่มือคลายเครียด (ฉบับปรับปรุงใหม่) ดูแลสุขภาพใจกันหน่อยนะ ตอน..."เครียดได้ คลายเป็น"</i> (พิมพ์ครั้งที่ 2). กรมสุขภาพจิต กระทรวงสาธารณสุข.</li>
+          <li>ขวัญตา พันมหา, พนมพร พุ่มจันทร์, เอื้ออนุช ถนอมวงษ์, และสุชาดา สกลกิจรุ่งโรจน์. (2565). การเขียนบำบัดสำหรับความวิตกกังวลในการสอบ. <i>วารสารจิตวิทยาคลินิกไทย (ออนไลน์), 53</i>(3), 76-90.</li>
+          <li>ไกรยุทธ สันตา และคณะ. (2568). ความชุกและปัจจัยที่มีความสัมพันธ์กับความเครียดของนักศึกษาระดับปริญญาตรีในมหาวิทยาลัยแห่งหนึ่ง ภาคเหนือของประเทศไทย ในยุคหลังการแพร่ระบาดโควิด-19. <i>วารสารสาธารณสุข มหาวิทยาลัยบูรพา, 20</i>(2), 93-104.</li>
+          <li>ธวัชชัย เอกสันติ และคณะ. (2566). ระดับความเครียดและการจัดการความเครียดเกี่ยวกับการศึกษาต่อในระดับอุดมศึกษาของนักเรียนชั้นมัธยมศึกษาปีที่ 6. <i>วารสารวิจัยการพยาบาลและสุขภาพ, 24</i>(3), 18-31.</li>
+          <li>สุภสิสร อภิชัยวิศรุตกุล, สมบัติ สกุลพรรณ์, และสรัญญา วรรณชัยกุล. (2568). ผลของโปรแกรมการเสริมสร้างทักษะการแก้ปัญหาต่อความเครียดของนักศึกษาพยาบาล. <i>วารสารวิจัยการพยาบาลและวิทยาศาสตร์สุขภาพ, 17</i>(2), e276407.</li>
+          <li>สุภาวดี เลิศสำราญ และสุจิตรา อู่รัตนมณี. (2560). ความเครียด ความวิตกกังวล และภาวะซึมเศร้าของนักเรียนวัยรุ่นที่เตรียมตัวสอบคัดเลือกเข้ามหาวิทยาลัย. <i>วารสารการพยาบาลจิตเวชและสุขภาพจิต, 31</i>(2), 78-94.</li>
+          <li>เอกอุมา อิ้มคำ. (2567). <i>การพยาบาลสุขภาพจิตและจิตเวช: การประยุกต์ใช้กรณีเลือกสรร</i> (พิมพ์ครั้งที่ 6). สำนักพิมพ์มหาวิทยาลัยธรรมศาสตร์.</li>
+          <li>องค์การยูนิเซฟ ประเทศไทย และกรมสุขภาพจิต. (ม.ป.ป.). <i>คู่มือดูแลสุขภาพใจเพื่อวัยรุ่น</i>. องค์การทุนเพื่อเด็กแห่งสหประชาชาติ (ยูนิเซฟ) ประเทศไทย.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<footer>
+  แผนการสอนสุขภาพจิตศึกษา · วิทยาลัยพยาบาลบรมราชชนนี จังหวัดนนทบุรี คณะพยาบาลศาสตร์ สถาบันพระบรมราชชนก<br>
+  สื่อนี้ใช้เพื่อการเรียนรู้ ไม่ใช่การวินิจฉัยหรือรักษา · สายด่วนสุขภาพจิต 1323 ตลอด 24 ชั่วโมง
+</footer>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ═══════════ UTIL ═══════════ */
+const $  = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> Array.from((r||document).querySelectorAll(s));
+const RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+let toastT;
+function toast(m){ const t=$('#toast'); t.textContent=m; t.classList.add('on'); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove('on'),2600); }
+
+let AC=null, sndOn=false;
+function tone(f,d,v){
+  if(!sndOn) return;
+  try{ if(!AC) AC=new (window.AudioContext||window.webkitAudioContext)(); }catch(e){ return; }
+  if(AC.state==='suspended') AC.resume();
+  const o=AC.createOscillator(), g=AC.createGain();
+  o.type='sine'; o.frequency.value=f;
+  g.gain.setValueAtTime(0,AC.currentTime);
+  g.gain.linearRampToValueAtTime(v||.12,AC.currentTime+.05);
+  g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+(d||.5));
+  o.connect(g); g.connect(AC.destination); o.start(); o.stop(AC.currentTime+(d||.5)+.05);
+}
+$('#sndBtn').addEventListener('click',function(){
+  sndOn=!sndOn; this.classList.toggle('on',sndOn); this.setAttribute('aria-pressed',sndOn);
+  this.innerHTML = sndOn?'<i>🔊</i><span>เสียงนำจังหวะ: เปิด</span>':'<i>🔇</i><span>เสียงนำจังหวะ: ปิด</span>';
+  if(sndOn) tone(523,.3);
+});
+
+/* ═══════════ พลังใจ ═══════════ */
+const CALM={pts:0,done:{}};
+function award(k,n,msg){
+  if(CALM.done[k]) return;
+  CALM.done[k]=true; CALM.pts=Math.min(100,CALM.pts+n);
+  $('#gaugeFill').style.width=CALM.pts+'%'; $('#gaugeVal').textContent=CALM.pts+'%';
+  if(msg) toast(msg);
+  if(CALM.pts>=100) $('#gaugeNote').textContent='ฝึกครบทุกเทคนิคแล้ว ✓';
+}
+
+/* ═══════════ NAV ═══════════ */
+const SEC=[['s1','หน้าแรก'],['s2','สถานการณ์'],['s3','ความหมาย'],['s4','สาเหตุ'],['s5','ผลกระทบ'],['s6','ห้องฝึก'],['s7','ST-5'],['s8','เกมทบทวน'],['s9','สรุป']];
+$('#railNav').innerHTML = SEC.map((s,i)=>`<button class="rl${i===0?' on':''}" data-go="${s[0]}"><b>${String(i+1).padStart(2,'0')}</b><span>${s[1]}</span></button>`).join('');
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-go]'); if(!b) return;
+  const el=document.getElementById(b.dataset.go); if(!el) return;
+  const off = window.innerWidth<=1060 ? 70 : 0;
+  window.scrollTo({top: el.getBoundingClientRect().top+window.scrollY-off, behavior: RM?'auto':'smooth'});
+});
+const spy=new IntersectionObserver(es=>{es.forEach(e=>{ if(e.isIntersecting) $$('.rl').forEach(b=>b.classList.toggle('on', b.dataset.go===e.target.id)); });},{rootMargin:'-45% 0px -50% 0px'});
+SEC.forEach(s=>{const el=document.getElementById(s[0]); if(el) spy.observe(el);});
+const rev=new IntersectionObserver(es=>{es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); rev.unobserve(e.target); } });},{threshold:.1});
+$$('.reveal').forEach(el=>rev.observe(el));
+
+/* ═══════════ 3D CORE ═══════════ */
+const HAS3D = !!window.THREE;
+const SCENES=[];
+function loop(){ requestAnimationFrame(loop); const t=performance.now()/1000; for(const s of SCENES) if(s.visible) s.tick(t); }
+if(HAS3D) loop();
+
+let ENV=null;
+function makeRenderer(canvas){
+  let r; try{ r=new THREE.WebGLRenderer({canvas:canvas, alpha:true, antialias:true}); }catch(e){ return null; }
+  r.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  r.outputEncoding = THREE.sRGBEncoding;
+  r.toneMapping = THREE.ACESFilmicToneMapping;
+  r.toneMappingExposure = 1.0;
+  r.shadowMap.enabled = true;
+  r.shadowMap.type = THREE.PCFSoftShadowMap;
+  if(!ENV){
+    try{
+      const c=document.createElement('canvas'); c.width=128; c.height=64;
+      const x=c.getContext('2d');
+      const g=x.createLinearGradient(0,0,0,64);
+      g.addColorStop(0,'#ffffff'); g.addColorStop(.42,'#f2f4f8'); g.addColorStop(.52,'#dbe0e9'); g.addColorStop(1,'#aeb5c4');
+      x.fillStyle=g; x.fillRect(0,0,128,64);
+      x.fillStyle='rgba(255,255,255,.95)'; x.beginPath(); x.ellipse(38,14,26,10,0,0,7); x.fill();
+      const tex=new THREE.CanvasTexture(c); tex.mapping=THREE.EquirectangularReflectionMapping;
+      const pm=new THREE.PMREMGenerator(r); pm.compileEquirectangularShader();
+      ENV=pm.fromEquirectangular(tex).texture; pm.dispose(); tex.dispose();
+    }catch(e){ ENV=null; }
+  }
+  return r;
+}
+function lights(scene, groundY){
+  scene.add(new THREE.HemisphereLight(0xffffff,0xC9CEDA,.42));
+  const key=new THREE.DirectionalLight(0xffffff,2.1);
+  key.position.set(2.6,4.4,3.2); key.castShadow=true;
+  key.shadow.mapSize.set(1024,1024);
+  const c=key.shadow.camera; c.left=-2.6; c.right=2.6; c.top=3; c.bottom=-2.6; c.near=.5; c.far=14;
+  key.shadow.bias=-0.0012; key.shadow.radius=3;
+  scene.add(key);
+  const fill=new THREE.DirectionalLight(0xE2E9FF,.55); fill.position.set(-3.4,1.4,2.6); scene.add(fill);
+  const rim=new THREE.DirectionalLight(0xffffff,.8); rim.position.set(-1.2,2.4,-3.4); scene.add(rim);
+  const gm=new THREE.Mesh(new THREE.PlaneGeometry(16,16), new THREE.ShadowMaterial({opacity:.17, color:0x1B2138}));
+  gm.rotation.x=-Math.PI/2; gm.position.y=groundY; gm.receiveShadow=true; scene.add(gm);
+}
+function watch(canvas,obj){
+  obj.visible=false;
+  new IntersectionObserver(es=>es.forEach(e=>obj.visible=e.isIntersecting),{threshold:.02}).observe(canvas);
+  SCENES.push(obj);
+}
+function fit(canvas,r,cam){
+  const w=canvas.clientWidth||320, h=canvas.clientHeight||320;
+  if(w!==r.__w || h!==r.__h){ r.setSize(w,h,false); cam.aspect=w/h; cam.updateProjectionMatrix(); r.__w=w; r.__h=h; }
+}
+/* ลากเพื่อหมุน — ไม่หมุนเอง */
+function dragCtrl(canvas,target,onTap){
+  let down=false,px=0,py=0,moved=0;
+  const st={vx:0,vy:0};
+  canvas.addEventListener('pointerdown',e=>{ down=true; moved=0; px=e.clientX; py=e.clientY; try{canvas.setPointerCapture(e.pointerId);}catch(_){} });
+  canvas.addEventListener('pointermove',e=>{
+    if(!down) return;
+    const dx=e.clientX-px, dy=e.clientY-py; px=e.clientX; py=e.clientY; moved+=Math.abs(dx)+Math.abs(dy);
+    st.vx=dx*0.006; st.vy=dy*0.004;
+    target.rotation.y+=dx*0.008;
+    target.rotation.x=clamp(target.rotation.x+dy*0.005,-.55,.55);
+  });
+  canvas.addEventListener('pointerup',e=>{ if(!down) return; down=false; if(moved<8&&onTap) onTap(e); });
+  canvas.addEventListener('pointercancel',()=>{down=false;});
+  return { get down(){return down;}, st:st, damp(t){ if(down) return; t.rotation.y+=st.vx; st.vx*=.94; st.vy*=.94; } };
+}
+
+/* ═══════════ หุ่นจำลองร่างกาย (geometry แบบกวาดหน้าตัด) ═══════════ */
+function sweep(pts, keys, tub, rad){
+  const curve = new THREE.CatmullRomCurve3(pts.map(p=>new THREE.Vector3(p[0],p[1],p[2])));
+  const fr = curve.computeFrenetFrames(tub,false);
+  const pos=[], idx=[];
+  const R = t=>{
+    for(let i=0;i<keys.length-1;i++){
+      if(t<=keys[i+1][0]){
+        const a=keys[i], b=keys[i+1];
+        let u=(t-a[0])/Math.max(.0001,b[0]-a[0]); u=u*u*(3-2*u);
+        return [a[1]+(b[1]-a[1])*u, a[2]+(b[2]-a[2])*u];
+      }
+    }
+    return [keys[keys.length-1][1], keys[keys.length-1][2]];
+  };
+  for(let i=0;i<=tub;i++){
+    const t=i/tub, P=curve.getPointAt(t), N=fr.normals[i], B=fr.binormals[i], r=R(t);
+    for(let j=0;j<=rad;j++){
+      const a=(j/rad)*Math.PI*2, cx=Math.cos(a)*r[0], cy=Math.sin(a)*r[1];
+      pos.push(P.x+N.x*cx+B.x*cy, P.y+N.y*cx+B.y*cy, P.z+N.z*cx+B.z*cy);
+    }
+  }
+  for(let i=0;i<tub;i++) for(let j=0;j<rad;j++){
+    const a=i*(rad+1)+j, b=a+rad+1;
+    idx.push(a,b,a+1, b,b+1,a+1);
+  }
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
+  g.setIndex(idx); g.computeVertexNormals();
+  return { geo:g, curve:curve, R:R };
+}
+
+function makeFigure(canvasId, opt){
+  const canvas=document.getElementById(canvasId); if(!canvas||!HAS3D) return null;
+  opt=opt||{};
+  const r=makeRenderer(canvas); if(!r) return null;
+  const scene=new THREE.Scene();
+  if(ENV) scene.environment=ENV;
+  const cam=new THREE.PerspectiveCamera(36,1,.1,60); cam.position.set(0,.1,5.6);
+  const grp=new THREE.Group(); grp.position.y=-0.30; grp.rotation.y=-0.42; scene.add(grp);
+  lights(scene,-1.46);
+
+  const BASE=0xE6DED5;
+  const parts={};
+  function mat(){ return new THREE.MeshStandardMaterial({ color:BASE, roughness:.58, metalness:.03, envMapIntensity:.85 }); }
+  function put(geo,name,px,py,pz,sc){
+    const m=new THREE.Mesh(geo,mat());
+    if(px!==undefined) m.position.set(px,py,pz||0);
+    if(sc) m.scale.set(sc[0],sc[1],sc[2]);
+    m.castShadow=true; m.receiveShadow=true;
+    m.userData.base=new THREE.Color(BASE);
+    grp.add(m); (parts[name]=parts[name]||[]).push(m); return m;
+  }
+  /* ลำตัว */
+  put(sweep([[0,.10,0],[0,.30,-.012],[0,.56,-.03],[0,.82,-.012],[0,1.06,.008],[0,1.20,.02]],
+      [[0,.185,.135],[.10,.244,.176],[.34,.203,.145],[.62,.265,.181],[.86,.272,.163],[1,.214,.126]],46,34).geo,'torsoL');
+  /* ส่วนอกใช้ mesh ซ้อนเพื่อไฮไลต์แยกส่วนบน */
+  put(sweep([[0,.74,-.02],[0,.95,-.005],[0,1.12,.012],[0,1.21,.022]],
+      [[0,.256,.176],[.45,.272,.176],[.82,.256,.152],[1,.212,.124]],20,34).geo,'torsoU');
+  put(new THREE.SphereGeometry(.118,24,18),'torsoU',.262,1.145,.005,[1,.95,1]);
+  put(new THREE.SphereGeometry(.118,24,18),'torsoU',-.262,1.145,.005,[1,.95,1]);
+  /* คอ + ศีรษะ */
+  put(sweep([[0,1.16,.01],[0,1.26,.02],[0,1.34,.028]],[[0,.093,.083],[.6,.086,.077],[1,.082,.074]],10,24).geo,'neck');
+  put(new THREE.SphereGeometry(.212,36,28),'head',0,1.545,.012,[.93,1.13,1.0]);
+  put(new THREE.SphereGeometry(.10,20,14),'head',0,1.435,.115,[1,.85,.75]);
+  /* แขน */
+  [[1,'armR','handR'],[-1,'armL','handL']].forEach(function(a){
+    const s=a[0];
+    put(sweep([[s*.285,1.115,.008],[s*.335,.84,.0],[s*.352,.58,.015],[s*.366,.34,.045]],
+        [[0,.093,.093],[.30,.079,.079],[.66,.061,.061],[1,.050,.050]],26,20).geo,a[1]);
+    put(new THREE.SphereGeometry(.056,18,14),a[2],s*.374,.215,.055,[1,1.85,.62]);
+  });
+  /* ขา */
+  [[1,'legR','footR'],[-1,'legL','footL']].forEach(function(a){
+    const s=a[0];
+    put(sweep([[s*.128,.22,0],[s*.140,-.22,.012],[s*.132,-.60,-.008],[s*.126,-1.00,.0]],
+        [[0,.147,.147],[.32,.118,.118],[.68,.080,.080],[1,.062,.062]],26,20).geo,a[1]);
+    put(new THREE.SphereGeometry(.062,18,14),a[2],s*.126,-1.115,.055,[1,.72,2.05]);
+  });
+
+  /* จุดกดบนร่างกาย */
+  const hots=[];
+  if(opt.hotspots){
+    opt.hotspots.forEach((h,i)=>{
+      const m=new THREE.Mesh(new THREE.SphereGeometry(.062,20,16),
+        new THREE.MeshStandardMaterial({color:0xE8A21E, roughness:.3, metalness:.05, emissive:0x704E00, emissiveIntensity:.55}));
+      m.position.set(h.p[0],h.p[1],h.p[2]); m.userData.hot=i; m.castShadow=false; grp.add(m); hots.push(m);
+      const ring=new THREE.Mesh(new THREE.TorusGeometry(.105,.009,8,30), new THREE.MeshBasicMaterial({color:0xE8A21E, transparent:true, opacity:.55}));
+      ring.userData.spin=true; m.add(ring);
+    });
+  }
+  const ray=new THREE.Raycaster(), v2=new THREE.Vector2();
+  const ctrl=dragCtrl(canvas,grp, e=>{
+    if(!hots.length||!opt.onHot) return;
+    const b=canvas.getBoundingClientRect();
+    v2.x=((e.clientX-b.left)/b.width)*2-1; v2.y=-((e.clientY-b.top)/b.height)*2+1;
+    ray.setFromCamera(v2,cam);
+    const hit=ray.intersectObjects(hots,true)[0];
+    if(hit){ const o=hit.object.userData.hot!==undefined?hit.object:hit.object.parent; api.focus(o.userData.hot); opt.onHot(o.userData.hot); }
+  });
+
+  let active=null, focusIdx=-1;
+  const C_HI=new THREE.Color(0x9AA8F0), E_HI=new THREE.Color(0x2C3A9E), E_OFF=new THREE.Color(0x000000);
+  const api={
+    visible:false,
+    highlight(l){ active=l; },
+    focus(i){ focusIdx=i; },
+    tick(t){
+      fit(canvas,r,cam);
+      ctrl.damp(grp);
+      for(const k in parts){
+        const on = active && active.indexOf(k)>=0;
+        parts[k].forEach(m=>{
+          m.material.color.lerp(on?C_HI:m.userData.base,.10);
+          m.material.emissive.lerp(on?E_HI:E_OFF,.10);
+          m.material.emissiveIntensity=.5;
+        });
+      }
+      if(!RM){
+        const br=1+Math.sin(t*0.7)*0.012;
+        (parts.torsoU||[]).forEach(m=>{ m.scale.x=(m.userData.sx||(m.userData.sx=m.scale.x))*br; m.scale.z=(m.userData.sz||(m.userData.sz=m.scale.z))*br; });
+      }
+      hots.forEach((m,i)=>{
+        const f=i===focusIdx;
+        m.scale.setScalar(f?1.45:1+Math.sin(t*2+i)*0.07);
+        m.material.color.setHex(f?0x0E9184:0xE8A21E);
+        m.material.emissive.setHex(f?0x044A42:0x704E00);
+        if(m.children[0]) m.children[0].rotation.z=t*0.9, m.children[0].rotation.x=Math.PI/2*Math.sin(t*.4);
+      });
+      r.render(scene,cam);
+    }
+  };
+  watch(canvas,api);
+  return api;
+}
+
+/* ═══════════ ทรงกลม / ก้อนหิน ═══════════ */
+function makeBall(canvasId, opt){
+  const canvas=document.getElementById(canvasId); if(!canvas||!HAS3D) return null;
+  opt=opt||{};
+  const r=makeRenderer(canvas); if(!r) return null;
+  const scene=new THREE.Scene(); if(ENV) scene.environment=ENV;
+  const cam=new THREE.PerspectiveCamera(38,1,.1,60); cam.position.set(0,.35,4.5); cam.lookAt(0,-.05,0);
+  const grp=new THREE.Group(); scene.add(grp);
+  lights(scene,-1.12);
+  // พื้นรับเงาอยู่ที่ y=-1.12
+
+  let geo;
+  if(opt.rock){
+    geo=new THREE.IcosahedronGeometry(1,3).toNonIndexed();
+    const p=geo.attributes.position, v=new THREE.Vector3();
+    for(let i=0;i<p.count;i++){
+      v.fromBufferAttribute(p,i);
+      const n=Math.sin(v.x*3.1+v.y*5.7)*.5+Math.sin(v.y*4.3+v.z*2.9)*.34+Math.sin(v.z*6.1+v.x*3.7)*.26;
+      v.multiplyScalar(1+n*.085); p.setXYZ(i,v.x,v.y,v.z);
+    }
+    geo.computeVertexNormals();
+  } else geo=new THREE.SphereGeometry(1,64,48);
+
+  const mtl = opt.rock
+    ? new THREE.MeshStandardMaterial({color:0xB9A9A6, roughness:.92, metalness:.02, flatShading:true, envMapIntensity:.5})
+    : new THREE.MeshPhysicalMaterial({color:0xEDE7E0, roughness:.32, metalness:.0, clearcoat:.75, clearcoatRoughness:.28, envMapIntensity:1.0});
+  const ball=new THREE.Mesh(geo,mtl); ball.castShadow=true; ball.receiveShadow=true;
+  ball.position.y=opt.sit?(-1.12+(opt.scale||.86)):-.16; ball.scale.setScalar(opt.scale||.86); grp.add(ball);
+
+  const ctrl=dragCtrl(canvas,grp,null);
+  let tScl=opt.scale||.86, cur=tScl, hit=0;
+  const tCol=new THREE.Color(mtl.color.getHex());
+  const GY=-1.12;
+  const api={
+    visible:false,
+    setScale(v){ tScl=v; },
+    setColor(hex){ tCol.set(hex); },
+    hit(){ hit=1; },
+    tick(t){
+      fit(canvas,r,cam);
+      ctrl.damp(grp);
+      cur+=(tScl-cur)*.09; hit*=.88;
+      const sc=cur*(1+hit*.09);
+      ball.scale.setScalar(sc);
+      if(opt.sit) ball.position.y = GY + sc*1.0;
+      mtl.color.lerp(tCol,.07);
+      r.render(scene,cam);
+    }
+  };
+  watch(canvas,api);
+  return api;
+}
+
+/* ═══════════ ระดับความเครียด (สไลเดอร์) ═══════════ */
+const FIG={}, BALL={};
+FIG.hero = makeFigure('figHero');
+BALL.dial = makeBall('orbDial',{scale:.8});
+
+(function(){
+  const range=$('#dialRange'), zone=$('#dialZone'), title=$('#dialTitle'), text=$('#dialText'), cv=$('#curve');
+  const Z=[
+    {max:22,k:'HYPOSTRESS',c:'#6C82B8',b:'#B3C2DE',t:'ตื่นตัวน้อยเกินไป',d:'ยังไม่รู้สึกว่าต้องรีบ ผัดวันประกันพรุ่งได้เรื่อย ๆ อ่านไปแต่จำได้ไม่มาก'},
+    {max:58,k:'EUSTRESS',c:'#0E9184',b:'#93D5C9',t:'กำลังพอดี',d:'ตื่นตัว มีวินัยในการทบทวน จดจ่อกับหนังสือได้นาน นี่คือระดับที่เราอยากรักษาไว้'},
+    {max:80,k:'DISTRESS',c:'#C57C12',b:'#EBC98A',t:'เริ่มมากเกินไป',d:'เริ่มอ่านไม่เข้าหัว ต้องอ่านซ้ำหลายรอบ นอนหลับยาก หงุดหงิดง่าย ควรหยุดพักและใช้เทคนิคคลายเครียด'},
+    {max:101,k:'OVERLOAD',c:'#CE3E58',b:'#E79AA6',t:'ท่วมท้น',d:'ใจสั่น มือเย็น สมาธิสั้นลงชัดเจน เกิดภาวะสมองว่างเปล่าขณะทำข้อสอบ ระดับนี้ควรขอความช่วยเหลือ'}
+  ];
+  function draw(v){
+    if(!cv) return;
+    const dpr=Math.min(window.devicePixelRatio||1,2), w=cv.clientWidth||420, h=140;
+    cv.width=w*dpr; cv.height=h*dpr;
+    const c=cv.getContext('2d'); c.setTransform(dpr,0,0,dpr,0,0); c.clearRect(0,0,w,h);
+    const f=x=>{ const n=(x/w)*2-1; return h-22-(1-n*n*.92)*(h-48); };
+    c.strokeStyle='#E4E9F2'; c.lineWidth=1;
+    for(let i=0;i<=3;i++){ const y=22+i*((h-44)/3); c.beginPath(); c.moveTo(0,y); c.lineTo(w,y); c.stroke(); }
+    const g=c.createLinearGradient(0,0,w,0);
+    g.addColorStop(0,'#8FA8D8'); g.addColorStop(.34,'#0E9184'); g.addColorStop(.66,'#D9A03C'); g.addColorStop(1,'#CE3E58');
+    c.beginPath(); c.moveTo(0,f(0)); for(let x=0;x<=w;x+=3) c.lineTo(x,f(x));
+    c.strokeStyle=g; c.lineWidth=3.5; c.lineJoin='round'; c.stroke();
+    const px=(v/100)*w, py=f(px);
+    c.beginPath(); c.moveTo(px,py+6); c.lineTo(px,h-8); c.strokeStyle='#C8D0DE'; c.lineWidth=1; c.setLineDash([3,4]); c.stroke(); c.setLineDash([]);
+    c.beginPath(); c.arc(px,py,7,0,7); c.fillStyle='#fff'; c.fill(); c.lineWidth=2.5; c.strokeStyle=Z.find(z=>v<z.max).c; c.stroke();
+    c.fillStyle='#79839E'; c.font='500 11px "IBM Plex Mono", monospace';
+    c.fillText('ประสิทธิภาพการทำข้อสอบ',2,12);
+  }
+  function upd(){
+    const v=+range.value, z=Z.find(z=>v<z.max);
+    zone.textContent=z.k; zone.style.color=z.c; zone.style.background=z.c+'14'; zone.style.border='1px solid '+z.c+'44';
+    title.textContent=z.t; text.textContent=z.d;
+    if(BALL.dial){ BALL.dial.setColor(z.b); BALL.dial.setScale(.60+(v/100)*.36); }
+    draw(v);
+  }
+  range.addEventListener('input',upd);
+  window.addEventListener('resize',()=>draw(+range.value));
+  setTimeout(upd,80);
+})();
+
+/* ═══════════ สาเหตุ ═══════════ */
+(function(){
+  const C=[
+    {t:'การเรียนและลักษณะของการสอบ', l:['เนื้อหาที่ต้องทบทวนมีมาก แต่เวลาเตรียมตัวจำกัด','การสอบเดิมพันสูง เช่น สอบคัดเลือกเข้าศึกษาต่อ สอบรวบยอดก่อนจบ','สอบภาคปฏิบัติที่ต้องแสดงทักษะต่อหน้าผู้คุมสอบ','ไม่มีแผนการอ่านที่ชัดเจน และผัดวันประกันพรุ่ง'], s:'ธวัชชัย เอกสันติ และคณะ, 2566'},
+    {t:'ความคิดและการประเมินตนเอง', l:['คาดหวังในตนเองสูงเกินจริง และคิดแบบสมบูรณ์แบบ','ความคิดอัตโนมัติทางลบ เช่น “ถ้าสอบไม่ผ่านชีวิตฉันจบแน่”','ขาดความเชื่อมั่นในตนเอง จึงมองการสอบเป็นภัยคุกคามมากกว่าความท้าทาย'], s:''},
+    {t:'ครอบครัวและสังคม', l:['ความคาดหวังของผู้ปกครอง','การถูกเปรียบเทียบกับพี่น้องหรือเพื่อน','การแข่งขันในกลุ่มเพื่อน','ขาดแรงสนับสนุนทางสังคม — ในทางกลับกัน แรงสนับสนุนจากครอบครัวช่วยลดความเครียดอย่างมีนัยสำคัญ'], s:'สุภาวดี เลิศสำราญ และสุจิตรา อู่รัตนมณี, 2560'},
+    {t:'สุขภาพและพฤติกรรมการใช้ชีวิต', l:['อดนอนอ่านหนังสือหลายคืน และหักโหมอ่านโดยไม่พัก','ดื่มกาแฟหรือเครื่องดื่มชูกำลังมาก','กินไม่ตรงเวลา และขาดการออกกำลังกาย','ใช้สื่อสังคมออนไลน์มากเกินไป'], s:'ยูนิเซฟ ประเทศไทย และกรมสุขภาพจิต'},
+    {t:'เศรษฐกิจและสภาพแวดล้อมการเรียน', l:['ภาระค่าใช้จ่ายในการเรียนพิเศษและค่าสมัครสอบ','ที่พักซึ่งไม่เอื้อต่อการอ่านหนังสือ','รูปแบบการจัดการเรียนการสอน','ความสัมพันธ์กับเพื่อนและอาจารย์'], s:'ไกรยุทธ สันตา และคณะ, 2568'}
+  ];
+  $('#causes').innerHTML = C.map((c,i)=>`
+   <div class="acc">
+     <button class="acc-h"><span class="acc-n">${i+1}</span><span class="acc-t">${c.t}</span><span class="acc-x">+</span></button>
+     <div class="acc-b"><div class="acc-in"><ul>${c.l.map(x=>`<li>${x}</li>`).join('')}</ul>${c.s?`<div class="src">${c.s}</div>`:''}</div></div>
+   </div>`).join('');
+  $('#causes').addEventListener('click',e=>{
+    const h=e.target.closest('.acc-h'); if(!h) return;
+    const a=h.parentElement, was=a.classList.contains('on');
+    $$('#causes .acc').forEach(x=>x.classList.remove('on'));
+    if(!was) a.classList.add('on');
+  });
+})();
+
+/* ═══════════ ผลกระทบ ═══════════ */
+(function(){
+  const HOT=[
+    {p:[0,1.60,.20], n:'ศีรษะ', s:'ปวดศีรษะ · ไมเกรน · คิดวนซ้ำไปมา'},
+    {p:[.24,1.20,.14], n:'คอ บ่า ไหล่', s:'ปวดตึงกล้ามเนื้อคอ บ่า ไหล่ จากการนั่งอ่านนาน'},
+    {p:[0,.95,.19], n:'หน้าอก', s:'ใจสั่น · หายใจไม่อิ่ม · แน่นหน้าอก'},
+    {p:[0,.45,.17], n:'ท้อง', s:'ปวดท้อง · ท้องเสียหรือท้องผูก · คลื่นไส้ · เบื่ออาหารหรือกินมากกว่าปกติ'},
+    {p:[-.40,.20,.09], n:'มือ', s:'มือสั่น · มือเย็น · เหงื่อออกฝ่ามือ · กัดเล็บ'},
+    {p:[.13,-1.10,.14], n:'เท้า', s:'เท้าเย็น · เหงื่อออกฝ่าเท้า · ผุดลุกผุดนั่ง'}
+  ];
+  FIG.body = makeFigure('figBody',{ hotspots:HOT, onHot:i=>{ $('#hotRead').innerHTML='<b>'+HOT[i].n+'</b> — '+HOT[i].s; tone(660,.2,.06); } });
+  const T=[
+    {t:'ร่างกาย', l:['ปวดศีรษะ ไมเกรน','ปวดตึงคอ บ่า ไหล่','ใจสั่น หายใจไม่อิ่ม','มือเย็น เท้าเย็น','เหงื่อออกฝ่ามือฝ่าเท้า','ปวดท้อง ท้องเสียหรือท้องผูก','เบื่ออาหารหรือกินมากกว่าปกติ','นอนไม่หลับ อ่อนเพลีย','ภูมิต้านทานลดลง เจ็บป่วยง่าย']},
+    {t:'จิตใจและอารมณ์', l:['วิตกกังวล กระวนกระวาย','หงุดหงิดง่าย โกรธง่าย','ร้องไห้ง่าย ท้อแท้','รู้สึกไร้ค่า','กลัวความล้มเหลว','รายที่รุนแรงอาจมีภาวะซึมเศร้า']},
+    {t:'ความคิดและการเรียนรู้', l:['สมาธิสั้นลง','อ่านหนังสือไม่เข้าหัว ต้องอ่านซ้ำ','ความจำระยะสั้นลดลง','คิดวนซ้ำไปมา','ตัดสินใจช้า ลังเลในการเลือกคำตอบ','สมองว่างเปล่าขณะอยู่ในห้องสอบ']},
+    {t:'พฤติกรรม', l:['ผัดวันประกันพรุ่ง','หลีกเลี่ยงการอ่านหนังสือ','เล่นโทรศัพท์และเกมมากขึ้น','อดนอน ดื่มเครื่องดื่มชูกำลังมาก','กัดเล็บ ผุดลุกผุดนั่ง','แยกตัวจากเพื่อนและครอบครัว']}
+  ];
+  const tabs=$('#impactTabs'), list=$('#impactList');
+  tabs.innerHTML=T.map((t,i)=>`<button class="tab${i===0?' on':''}" data-i="${i}">${t.t}</button>`).join('');
+  function show(i){ $$('.tab',tabs).forEach(b=>b.classList.toggle('on',+b.dataset.i===i)); list.innerHTML=T[i].l.map(x=>`<li>${x}</li>`).join(''); }
+  tabs.addEventListener('click',e=>{const b=e.target.closest('.tab'); if(b) show(+b.dataset.i);});
+  show(0);
+})();
+
+/* ═══════════ ห้องฝึก ═══════════ */
+const LAB=[['🫁','ฝึกหายใจ'],['💪','ผ่อนคลายกล้ามเนื้อ'],['🧘','ฝึกสมาธิ'],['📝','เขียนระบาย'],['🔄','ปรับความคิด'],['⏱️','วางแผนอ่าน'],['❤️','ดูแลตัวเอง']];
+$('#labNav').innerHTML=LAB.map((l,i)=>`<button class="lb${i===0?' on':''}" data-i="${i}"><i>${l[0]}</i>${l[1]}<span class="lb-done" style="display:none"></span></button>`).join('');
+$('#labNav').addEventListener('click',e=>{
+  const b=e.target.closest('.lb'); if(!b) return; const i=+b.dataset.i;
+  $$('.lb').forEach(x=>x.classList.toggle('on',+x.dataset.i===i));
+  $$('.pane').forEach(p=>p.classList.toggle('on',+p.dataset.pane===i));
+});
+function labDone(i){ const d=$$('.lb')[i].querySelector('.lb-done'); if(d) d.style.display='block'; }
+
+/* 1 หายใจ */
+(function(){
+  const ball=makeBall('orbBreath',{scale:.72});
+  const PH=[['หายใจเข้า',4,'in'],['กลั้นไว้',4,'hold'],['ผ่อนลมออก',8,'out']];
+  let run=false, ph=0, left=4, cyc=0, iv=null;
+  const phEl=$('#brPhase'), cnEl=$('#brCount'), cyEl=$('#brCycles');
+  function paint(){
+    phEl.textContent=PH[ph][0]; cnEl.textContent=left;
+    const k=PH[ph][2];
+    if(ball) ball.setScale(k==='in'?1.02:k==='hold'?1.0:.58);
+  }
+  function step(){
+    left--;
+    if(left<=0){
+      ph=(ph+1)%3;
+      if(ph===0){ cyc++; cyEl.textContent=cyc; tone(392,.5,.1);
+        if(cyc>=5){ stop(); phEl.textContent='ครบ 5 รอบแล้ว'; cnEl.textContent='✓'; award('breath',18,'ฝึกหายใจครบ 5 รอบ · พลังใจ +18'); labDone(0); return; } }
+      else tone(ph===1?523:330,.35,.08);
+      left=PH[ph][1];
+    }
+    paint();
+  }
+  function start(){ if(run) return; run=true; ph=0; left=4; paint(); tone(523,.4,.1); $('#brStart').textContent='กำลังฝึก…'; iv=setInterval(step,1000); }
+  function stop(){ run=false; clearInterval(iv); $('#brStart').textContent='เริ่มฝึกหายใจ'; if(ball) ball.setScale(.72); }
+  $('#brStart').addEventListener('click',()=>run?stop():start());
+  $('#brReset').addEventListener('click',()=>{ stop(); cyc=0; ph=0; left=4; cyEl.textContent=0; phEl.textContent='พร้อมเริ่ม'; cnEl.textContent='4-4-8'; });
+})();
+
+/* 2 ผ่อนคลายกล้ามเนื้อ */
+(function(){
+  const G=[
+    ['มือและแขนขวา','กำมือ เกร็งแขน แล้วคลาย',['armR','handR']],
+    ['มือและแขนซ้าย','ทำเช่นเดียวกันกับข้างซ้าย',['armL','handL']],
+    ['หน้าผาก','เลิกคิ้วสูงแล้วคลาย ขมวดคิ้วแล้วคลาย',['head']],
+    ['ตา แก้ม จมูก','หลับตาแน่น ย่นจมูกแล้วคลาย',['head']],
+    ['ขากรรไกร ลิ้น ริมฝีปาก','กัดฟัน ใช้ลิ้นดันเพดานปาก เม้มปากแน่นแล้วคลาย',['head']],
+    ['คอ','ก้มหน้าให้คางจดคอแล้วคลาย เงยหน้าจนสุดแล้วคลาย',['neck']],
+    ['อก ไหล่ และหลัง','หายใจเข้าลึก กลั้นไว้แล้วคลาย ยกไหล่สูงแล้วคลาย',['torsoU']],
+    ['หน้าท้องและก้น','แขม่วท้องแล้วคลาย ขมิบก้นแล้วคลาย',['torsoL']],
+    ['เท้าและขาขวา','เหยียดขา งอนิ้วเท้า กระดกปลายเท้าแล้วคลาย',['legR','footR']],
+    ['เท้าและขาซ้าย','ทำเช่นเดียวกันกับข้างซ้าย',['legL','footL']]
+  ];
+  const fig=makeFigure('figPmr');
+  $('#pmrList').innerHTML=G.map((g,i)=>`<div class="pmr-item" data-i="${i}"><b>${String(i+1).padStart(2,'0')}</b>${g[0]}</div>`).join('');
+  const items=$$('#pmrList .pmr-item');
+  let i=0, tense=true, left=10, iv=null, run=false;
+  const st=$('#pmrState'), tm=$('#pmrTimer');
+  function render(){
+    items.forEach((el,k)=>{ el.classList.toggle('on',k===i&&run); el.classList.toggle('done',k<i); });
+    if(!run){ st.textContent='พร้อมเริ่ม'; tm.textContent='—'; if(fig) fig.highlight(null); return; }
+    st.innerHTML=(tense?'<span style="color:var(--indigo)">เกร็งค้างไว้</span>':'<span style="color:var(--teal)">ปล่อยคลาย</span>')+' · '+G[i][0];
+    tm.textContent=left; tm.style.color=tense?'var(--indigo)':'var(--teal)';
+    if(fig) fig.highlight(tense?G[i][2]:null);
+  }
+  function tick(){
+    left--;
+    if(left<=0){
+      if(tense){ tense=false; left=20; tone(330,.5,.09); }
+      else{
+        i++; tense=true; left=10;
+        if(i>=G.length){ stop(); st.textContent='ครบทั้ง 10 กลุ่มแล้ว ✓'; tm.textContent='✓'; items.forEach(el=>el.classList.add('done')); award('pmr',16,'ผ่อนคลายกล้ามเนื้อครบ 10 กลุ่ม · พลังใจ +16'); labDone(1); return; }
+        tone(523,.4,.1);
+      }
+    }
+    render();
+  }
+  function start(){ if(run) return; run=true; if(i>=G.length) i=0; tense=true; left=10; render(); tone(523,.4,.1); iv=setInterval(tick,1000); $('#pmrStart').textContent='กำลังฝึก…'; }
+  function stop(){ run=false; clearInterval(iv); $('#pmrStart').textContent='เริ่มไล่ทีละกลุ่ม'; if(fig) fig.highlight(null); }
+  $('#pmrStart').addEventListener('click',()=>run?stop():start());
+  $('#pmrStop').addEventListener('click',()=>{ stop(); i=0; render(); });
+  $('#pmrSkip').addEventListener('click',()=>{ if(!run) return; i++; tense=true; left=10; if(i>=G.length){ stop(); i=0; } render(); });
+  items.forEach(el=>el.addEventListener('click',()=>{ if(!run) return; i=+el.dataset.i; tense=true; left=10; render(); }));
+  render();
+})();
+
+/* 3 สมาธิ */
+(function(){
+  const pad=$('#zenPad'), nEl=$('#zenN'), tEl=$('#zenT'), stars=$('#zenStars'), guide=$('#zenGuide'), lv=$('#zenLv');
+  const L=[
+    ['ขั้นที่ 1','หายใจเข้านับ 1 หายใจออกนับ 1 · เข้านับ 2 ออกนับ 2 ไปจนถึง 5 แล้วเริ่มนับ 1 ใหม่ นับจนถึง 6, 7, 8, 9 และ 10 ครบ 10 ถือเป็น 1 รอบ'],
+    ['ขั้นที่ 2','เมื่อจิตใจสงบมากขึ้น ให้นับเร็วขึ้น คือ หายใจเข้านับ 1 หายใจออกนับ 2 · เข้านับ 3 ออกนับ 4 ไปจนถึง 10'],
+    ['ขั้นที่ 3','เมื่อนับได้เร็วและไม่ผิดพลาด ให้ใช้สติรับรู้ลมหายใจเข้าออกเพียงอย่างเดียว ไม่ต้องนับเลขอีก']
+  ];
+  lv.innerHTML=L.map((x,i)=>`<button class="tab${i===0?' on':''}" data-i="${i}">${x[0]}</button>`).join('');
+  function setLv(i){ $$('.tab',lv).forEach(b=>b.classList.toggle('on',+b.dataset.i===i)); guide.textContent=L[i][1]; }
+  lv.addEventListener('click',e=>{const b=e.target.closest('.tab'); if(b) setLv(+b.dataset.i);});
+  setLv(0);
+  let n=1, rounds=0;
+  function count(){
+    pad.classList.add('inhale'); setTimeout(()=>pad.classList.remove('inhale'),400);
+    tone(392+n*22,.3,.07);
+    stars.textContent='●'.repeat(Math.min(n,10));
+    if(n>=10){ rounds++; n=1; tEl.textContent='ครบ 1 รอบแล้ว ('+rounds+') · เริ่มนับใหม่'; award('zen',12,'ฝึกสมาธิครบ 1 รอบ · พลังใจ +12'); labDone(2); stars.textContent='○'.repeat(10); }
+    else { n++; tEl.textContent='แตะเมื่อหายใจเข้า–ออกครบหนึ่งครั้ง'; }
+    nEl.textContent=n;
+  }
+  pad.addEventListener('click',count);
+  pad.addEventListener('keydown',e=>{ if(e.key===' '||e.key==='Enter'){ e.preventDefault(); count(); } });
+  $('#zenReset').addEventListener('click',()=>{ n=1; nEl.textContent=1; stars.textContent=''; tEl.textContent='แตะเมื่อหายใจเข้า–ออกครบหนึ่งครั้ง'; });
+})();
+
+/* 4 เขียนระบาย */
+(function(){
+  $('#writeGo').addEventListener('click',()=>{
+    const ta=$('#writeArea');
+    if(!ta.value.trim()){ toast('ลองเขียนอะไรสักอย่างก่อนนะ'); ta.focus(); return; }
+    $('#paperWrap').classList.add('crush'); tone(200,.6,.07);
+    setTimeout(()=>{
+      ta.value=''; $('#paperWrap').style.display='none'; $('#paperWrap').classList.remove('crush');
+      $('#writeDone').classList.add('on');
+      award('write',10,'ปล่อยวางความกังวลแล้ว · พลังใจ +10'); labDone(3);
+    },1350);
+  });
+  $('#writeAgain').addEventListener('click',()=>{ $('#writeDone').classList.remove('on'); $('#paperWrap').style.display='block'; });
+})();
+
+/* 5 ปรับความคิด */
+(function(){
+  const P=[
+    ['“ถ้าสอบไม่ผ่าน ชีวิตฉันจบแน่”','“ฉันเตรียมตัวมาเต็มที่แล้ว จะทำข้อที่ทำได้ก่อน ไม่ว่าผลจะเป็นอย่างไรฉันยังมีทางเลือกอื่นเสมอ”'],
+    ['“ฉันต้องได้คะแนนเต็ม ห้ามผิดแม้แต่ข้อเดียว”','“ฉันจะทำให้ดีที่สุดเท่าที่เตรียมมา ผิดได้บ้างเป็นเรื่องปกติของการสอบ”'],
+    ['“เพื่อนอ่านจบหมดแล้ว ฉันคงโง่กว่าใครเขา”','“แต่ละคนมีจังหวะของตัวเอง ฉันจะโฟกัสที่แผนการอ่านของฉัน”'],
+    ['“ฉันจำอะไรไม่ได้เลย อ่านไปก็เท่านั้น”','“ฉันยังจำได้บางส่วน เดี๋ยวทบทวนหัวข้อที่ยังไม่แน่นทีละหัวข้อ”'],
+    ['“ถ้าทำพ่อแม่ผิดหวัง ฉันก็ไม่มีค่าเลย”','“พ่อแม่เป็นห่วงฉัน และคุณค่าของฉันไม่ได้ขึ้นกับคะแนนสอบเพียงอย่างเดียว”']
+  ];
+  const sh=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1]);
+  const bad=sh(P.map((p,i)=>({i:i,t:p[0]}))), good=sh(P.map((p,i)=>({i:i,t:p[1]})));
+  $('#rfBad').innerHTML=bad.map(b=>`<button class="chip bad" data-i="${b.i}">${b.t}</button>`).join('');
+  $('#rfGood').innerHTML=good.map(g=>`<button class="chip good" data-i="${g.i}">${g.t}</button>`).join('');
+  let sel=null, score=0, combo=1;
+  function pick(el,side){
+    if(el.classList.contains('matched')) return;
+    if(side==='bad'){ $$('#rfBad .chip').forEach(c=>c.classList.remove('sel')); el.classList.add('sel'); sel=el; return; }
+    if(!sel){ toast('เลือกความคิดทางลบทางซ้ายก่อนนะ'); return; }
+    if(sel.dataset.i===el.dataset.i){
+      sel.classList.add('matched'); el.classList.add('matched'); sel.classList.remove('sel');
+      score++; combo++; tone(523+score*44,.35,.1);
+      $('#rfScore').textContent=score; $('#rfCombo').textContent='×'+combo;
+      $('#rfMsg').textContent=combo>2?'คอมโบ! จับทางได้แล้ว':'ถูกต้อง'; sel=null;
+      if(score>=P.length){ $('#rfMsg').textContent='ครบทั้ง 5 คู่แล้ว'; award('reframe',14,'ปรับความคิดครบทุกข้อ · พลังใจ +14'); labDone(4); }
+    } else {
+      el.classList.add('wrong'); setTimeout(()=>el.classList.remove('wrong'),450);
+      combo=1; $('#rfCombo').textContent='×1'; $('#rfMsg').textContent='ยังไม่ตรงคู่ ลองอีกครั้ง'; tone(160,.25,.07);
+    }
+  }
+  $('#rfBad').addEventListener('click',e=>{const c=e.target.closest('.chip'); if(c) pick(c,'bad');});
+  $('#rfGood').addEventListener('click',e=>{const c=e.target.closest('.chip'); if(c) pick(c,'good');});
+})();
+
+/* 6 วางแผนอ่าน */
+(function(){
+  const arc=$('#pomoArc'), tEl=$('#pomoT'), lEl=$('#pomoL');
+  const FULL=553, WORK=25*60, BRK=5*60;
+  let left=WORK, total=WORK, run=false, iv=null, brk=false;
+  function paint(){
+    tEl.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
+    arc.style.strokeDashoffset=FULL*(1-left/total);
+    arc.style.stroke=brk?'var(--teal)':'var(--amber)';
+    lEl.textContent=brk?'ช่วงพัก ยืดเหยียดกล้ามเนื้อ':'ช่วงอ่านหนังสือ';
+  }
+  function tick(){
+    left--;
+    if(left<=0){ tone(brk?659:523,.8,.14); brk=!brk; total=brk?BRK:WORK; left=total;
+      toast(brk?'พักได้แล้ว 5 นาที ลุกไปยืดเส้นยืดสาย':'พักครบแล้ว กลับมาอ่านต่อ 25 นาที'); }
+    paint();
+  }
+  $('#pomoGo').addEventListener('click',function(){
+    run=!run; this.textContent=run?'หยุดชั่วคราว':'เริ่มจับเวลา';
+    if(run){ iv=setInterval(tick,1000); award('pomo',8,'เริ่มรอบอ่านหนังสือแล้ว · พลังใจ +8'); labDone(5); } else clearInterval(iv);
+  });
+  $('#pomoRst').addEventListener('click',()=>{ clearInterval(iv); run=false; brk=false; total=WORK; left=WORK; $('#pomoGo').textContent='เริ่มจับเวลา'; paint(); });
+  paint();
+  const list=$('#planList'), input=$('#planIn');
+  function addItem(){
+    const v=input.value.trim(); if(!v) return;
+    const li=document.createElement('li');
+    li.innerHTML='<button class="tick" aria-label="ทำเสร็จแล้ว"></button><span></span><button class="x" aria-label="ลบ">×</button>';
+    li.querySelector('span').textContent=v;
+    li.querySelector('.tick').addEventListener('click',function(){ li.classList.toggle('done'); this.textContent=li.classList.contains('done')?'✓':''; if(li.classList.contains('done')) tone(659,.3,.09); });
+    li.querySelector('.x').addEventListener('click',()=>li.remove());
+    list.appendChild(li); input.value=''; input.focus();
+  }
+  $('#planAdd').addEventListener('click',addItem);
+  input.addEventListener('keydown',e=>{ if(e.key==='Enter') addItem(); });
+})();
+
+/* 7 ดูแลตัวเอง */
+(function(){
+  const C=[
+    ['😴','นอน 7–9 ชั่วโมง','เข้านอนและตื่นเป็นเวลา ไม่อดนอนคืนก่อนสอบ เพราะการนอนคือช่วงที่สมองจัดเก็บความจำระยะยาว'],
+    ['🍚','กินครบ 5 หมู่ ตรงเวลา','ไม่งดอาหารเช้าในวันสอบ'],
+    ['☕','จำกัดคาเฟอีน','เลี่ยงเครื่องดื่มชูกำลัง แอลกอฮอล์ และบุหรี่'],
+    ['🏃','ขยับวันละ 30 นาที','ออกกำลังกายหรือเดินเร็ว และยืดเหยียดระหว่างพักอ่าน'],
+    ['📱','โซเชียลไม่เกิน 2 ชั่วโมง','โดยเฉพาะช่วงก่อนนอน'],
+    ['💬','คุยกับใครสักคน','ระบายกับเพื่อน ครอบครัว หรืออาจารย์ที่ปรึกษา']
+  ];
+  $('#checks').innerHTML=C.map((c,i)=>`<button class="chk" data-i="${i}"><span class="chk-box">✓</span><span><b>${c[0]} ${c[1]}</b><small>${c[2]}</small></span></button>`).join('');
+  $$('#checks .chk-box').forEach(b=>b.style.color='transparent');
+  let n=0;
+  $('#checks').addEventListener('click',e=>{
+    const b=e.target.closest('.chk'); if(!b) return;
+    b.classList.toggle('on');
+    b.querySelector('.chk-box').style.color=b.classList.contains('on')?'#fff':'transparent';
+    if(b.classList.contains('on')){ tone(587,.25,.08); n++; if(n>=4){ award('care',12,'ดูแลพื้นฐานได้ดีมาก · พลังใจ +12'); labDone(6); } }
+    else n=Math.max(0,n-1);
+  });
+})();
+
+/* ═══════════ ST-5 ═══════════ */
+(function(){
+  const Q=['มีปัญหาการนอน นอนไม่หลับหรือนอนมาก','มีสมาธิน้อยลง','หงุดหงิด กระวนกระวาย ว้าวุ่นใจ','รู้สึกเบื่อ เซ็ง','ไม่อยากพบปะผู้คน'];
+  const O=['แทบไม่มี','เป็นบางครั้ง','บ่อยครั้ง','เป็นประจำ'];
+  const ans=new Array(Q.length).fill(null);
+  $('#st5Q').innerHTML=Q.map((q,i)=>`<div class="q"><div class="q-t"><b>${String(i+1).padStart(2,'0')}</b><span>${q}</span></div><div class="opts" data-q="${i}">${O.map((o,k)=>`<button class="opt" data-v="${k}">${o}</button>`).join('')}</div></div>`).join('');
+  $('#st5Q').addEventListener('click',e=>{
+    const b=e.target.closest('.opt'); if(!b) return;
+    const w=b.parentElement; $$('.opt',w).forEach(x=>x.classList.remove('on'));
+    b.classList.add('on'); ans[+w.dataset.q]=+b.dataset.v;
+  });
+  const LV=[
+    {max:5,n:'เครียดน้อย',c:'#0E9184',t:'ระดับความเครียดอยู่ในเกณฑ์ปกติ ไม่รบกวนการใช้ชีวิตประจำวัน',r:'รักษาสมดุลแบบนี้ไว้ นอนให้พอ ออกกำลังกาย และใช้เทคนิคหายใจคลายเครียดเป็นกิจวัตรก่อนอ่านหนังสือ'},
+    {max:8,n:'เครียดปานกลาง',c:'#C57C12',t:'เริ่มมีความเครียดในระดับที่รู้สึกได้ แต่ยังพอจัดการเองได้',r:'ฝึกหายใจ 4-4-8 และผ่อนคลายกล้ามเนื้อวันละครั้ง จัดตารางอ่านหนังสือแบบ 25–5 และหาเวลาพูดคุยกับคนที่ไว้ใจ'},
+    {max:10,n:'เครียดมาก',c:'#D2691E',t:'ความเครียดเริ่มรบกวนการนอน สมาธิ และอารมณ์',r:'ใช้เทคนิคคลายเครียดอย่างสม่ำเสมอ และควรปรึกษาอาจารย์ที่ปรึกษา อาจารย์แนะแนว หรือหน่วยให้คำปรึกษาของสถานศึกษา'},
+    {max:99,n:'เครียดมากที่สุด',c:'#CE3E58',t:'ความเครียดอยู่ในระดับสูงมาก ไม่ควรรับมือคนเดียว',r:'แนะนำให้ปรึกษาผู้เชี่ยวชาญ โทรสายด่วนสุขภาพจิต 1323 ได้ตลอด 24 ชั่วโมง หรือติดต่อหน่วยให้คำปรึกษาของสถานศึกษาโดยเร็ว'}
+  ];
+  $('#st5Go').addEventListener('click',()=>{
+    if(ans.some(a=>a===null)){ toast('ยังตอบไม่ครบทุกข้อนะ'); return; }
+    const sc=ans.reduce((a,b)=>a+b,0), lv=LV.find(l=>sc<l.max);
+    $('#st5Score').textContent=sc+' / 15'; $('#st5Score').style.color=lv.c;
+    $('#st5Lv').textContent=lv.n; $('#st5Lv').style.color=lv.c;
+    $('#st5Txt').textContent=lv.t;
+    $('#st5Rec').innerHTML='<div class="note" style="background:#fff; border:1px solid '+lv.c+'55; margin-top:16px"><b style="color:'+lv.c+'">สิ่งที่แนะนำต่อไป</b>'+lv.r+'</div>'
+      + (sc>=8 ? '<p style="margin-top:16px; font-size:16px; color:#8E2337">ถ้ารู้สึกว่าไม่ไหว นอนไม่หลับต่อเนื่อง หรือมีความคิดทำร้ายตนเอง โทร <b>1323</b> ได้ทันที การขอความช่วยเหลือคือทักษะ ไม่ใช่ความอ่อนแอ</p>' : '');
+    $('#st5Out').classList.add('on');
+    award('st5',8,'ประเมินตัวเองเรียบร้อย · พลังใจ +8');
+    setTimeout(()=>$('#st5Out').scrollIntoView({behavior:RM?'auto':'smooth',block:'center'}),120);
+  });
+  $('#st5Rst').addEventListener('click',()=>{ ans.fill(null); $$('#st5Q .opt').forEach(b=>b.classList.remove('on')); $('#st5Out').classList.remove('on'); });
+})();
+
+/* ═══════════ เกมทบทวน ═══════════ */
+(function(){
+  const rock=makeBall('orbQuiz',{rock:true, sit:true, scale:1.0});
+  const Q=[
+    {q:'ความเครียดระดับพอเหมาะ (Eustress) ส่งผลอย่างไรต่อการเตรียมสอบ',a:['กระตุ้นให้ตื่นตัวและมีวินัยในการทบทวนบทเรียน','ทำให้ความจำใช้งานลดลงทันที','ทำให้เกิดภาวะสมองว่างเปล่า','ไม่มีผลใด ๆ ต่อการเรียน'],c:0,e:'ความเครียดพอเหมาะเป็นแรงกระตุ้น เป้าหมายจึงไม่ใช่กำจัดให้หมด แต่รักษาระดับให้พอเหมาะและควบคุมได้'},
+    {q:'ความเครียดก่อนสอบประกอบด้วย 2 องค์ประกอบใด',a:['ความจำและสมาธิ','ความคิด (Worry) และอารมณ์/การตอบสนองทางร่างกาย (Emotionality)','ร่างกายและเศรษฐกิจ','ครอบครัวและเพื่อน'],c:1,e:'Worry คือความกังวลเรื่องผลสอบ ส่วน Emotionality คือใจสั่น มือสั่น เหงื่อออก ปวดท้อง หายใจไม่อิ่ม'},
+    {q:'ในการฝึกหายใจแบบ 4-4-8 ช่วงใดควรใช้เวลานานที่สุด',a:['ช่วงหายใจเข้า','ช่วงกลั้นหายใจ','ช่วงหายใจออก','เท่ากันทุกช่วง'],c:2,e:'หายใจออกนับ 1–8 ให้นานกว่าช่วงหายใจเข้าเสมอ เป็นสัญญาณบอกร่างกายว่าปลอดภัยแล้ว'},
+    {q:'การผ่อนคลายกล้ามเนื้อ ควรเกร็งค้างไว้นานเท่าใดก่อนปล่อยคลาย',a:['ประมาณ 3 วินาที','ประมาณ 10 วินาที','ประมาณ 30 วินาที','ประมาณ 1 นาที'],c:1,e:'เกร็งค้างไว้ประมาณ 10 วินาที แล้วปล่อยคลาย 10–20 วินาที สังเกตความรู้สึกที่ต่างกันระหว่างเกร็งกับคลาย'},
+    {q:'ข้อใดคือการปรับความคิดทางลบให้เป็นกลางตามความจริง',a:['“ฉันต้องได้ที่หนึ่งเท่านั้น”','“ไม่ต้องอ่านแล้ว ยังไงก็ไม่ผ่าน”','“ฉันเตรียมตัวมาเต็มที่แล้ว จะทำข้อที่ทำได้ก่อน”','“ถ้าสอบไม่ผ่านชีวิตฉันจบแน่”'],c:2,e:'การปรับความคิดไม่ใช่การคิดบวกหลอกตัวเอง แต่คือการพูดกับตัวเองตามความเป็นจริงและมองเห็นทางเลือกที่ยังมีอยู่'},
+    {q:'ในช่วงเตรียมสอบ ควรนอนหลับกี่ชั่วโมงต่อคืน',a:['3–4 ชั่วโมง','5–6 ชั่วโมง','7–9 ชั่วโมง','มากกว่า 12 ชั่วโมง'],c:2,e:'การนอนคือช่วงที่สมองจัดเก็บความจำระยะยาว การอดนอนคืนก่อนสอบจึงเป็นการทำลายสิ่งที่อ่านมาทั้งหมด'},
+    {q:'เทคนิคการอ่านหนังสือที่ช่วยคงสมาธิและลดความล้าของสมองคือข้อใด',a:['อ่านรวดเดียว 4 ชั่วโมงไม่พัก','อ่าน 25–30 นาที แล้วพัก 5 นาที','อ่านเฉพาะคืนก่อนสอบ','อ่านพร้อมดูซีรีส์ไปด้วย'],c:1,e:'ซอยเนื้อหาเป็นส่วนย่อย ตั้งเป้าที่ทำได้จริง เริ่มจากหัวข้อที่ยากก่อน แล้วอ่าน 25–30 นาที พัก 5 นาที'},
+    {q:'การเขียนบำบัด (Expressive writing) ช่วยลดความวิตกกังวลได้อย่างไร',a:['ทำให้ลายมือสวยขึ้น','ช่วยปลดภาระของความจำใช้งานที่ถูกใช้ไปกับความกังวล','ทำให้จำเนื้อหาได้มากขึ้นโดยตรง','ช่วยให้ได้คะแนนเพิ่มพิเศษ'],c:1,e:'เขียนก่อนสอบราว 10 นาที เขียนเพื่อระบายเท่านั้น ไม่ต้องให้ใครอ่าน เขียนเสร็จแล้วพับเก็บหรือทิ้งไป'},
+    {q:'เป้าหมายที่ถูกต้องของการจัดการความเครียดก่อนสอบคือข้อใด',a:['กำจัดความเครียดให้หมดไปโดยสิ้นเชิง','รักษาระดับความเครียดให้พอเหมาะและควบคุมได้','เพิ่มความเครียดให้มากที่สุดเพื่อกระตุ้นตัวเอง','หลีกเลี่ยงการสอบทั้งหมด'],c:1,e:'ความเครียดคือพลังงาน หน้าที่ของเราคือปรับให้อยู่ในระดับที่ใช้งานได้ ไม่ใช่ทำให้หายไป'},
+    {q:'หากเครียดมาก นอนไม่หลับต่อเนื่อง หรือมีความคิดทำร้ายตนเอง ควรทำอย่างไร',a:['รอให้หายเอง','เก็บไว้คนเดียวไม่บอกใคร','โทรสายด่วนสุขภาพจิต 1323 หรือปรึกษาหน่วยให้คำปรึกษาของสถานศึกษา','อดนอนอ่านหนังสือให้มากขึ้น'],c:2,e:'สายด่วน 1323 ให้บริการตลอด 24 ชั่วโมง การขอความช่วยเหลือคือทักษะ ไม่ใช่ความอ่อนแอ'}
+  ];
+  let i=0, hp=100, pt=0, lock=false;
+  const qtEl=$('#qText'), ansEl=$('#qAns'), fbEl=$('#qFb'), hpEl=$('#hpFill'), hpN=$('#hpN'), fx=$('#fx');
+  function render(){
+    const q=Q[i];
+    $('#qNo').textContent='ข้อ '+String(i+1).padStart(2,'0')+' / '+Q.length;
+    $('#qPt').textContent=pt+' คะแนน';
+    qtEl.textContent=q.q; fbEl.textContent='';
+    ansEl.innerHTML=q.a.map((a,k)=>`<button class="ans" data-k="${k}">${a}</button>`).join('');
+    lock=false;
+  }
+  function flash(t,c){ fx.textContent=t; fx.style.color=c; fx.classList.remove('go'); void fx.offsetWidth; fx.classList.add('go'); }
+  ansEl.addEventListener('click',e=>{
+    const b=e.target.closest('.ans'); if(!b||lock) return;
+    lock=true;
+    const q=Q[i], k=+b.dataset.k, ok=k===q.c;
+    $$('.ans',ansEl).forEach((x,idx)=>{ x.disabled=true; if(idx===q.c) x.classList.add('right'); });
+    if(ok){
+      b.classList.add('right'); pt+=10; hp=Math.max(0,hp-10);
+      flash('−10','#0E9184'); tone(660,.35,.11);
+      if(rock){ rock.hit(); rock.setScale(.34+hp/100*.66); rock.setColor(hp<=0?'#8FD3C7':(hp<50?'#C3C7C0':'#B9A9A6')); }
+    } else { b.classList.add('wrong'); flash('พลาด','#CE3E58'); tone(150,.4,.09); if(rock) rock.hit(); }
+    fbEl.innerHTML=(ok?'<b style="color:var(--teal)">ถูกต้อง</b> — ':'<b style="color:var(--rose)">ยังไม่ใช่</b> — ')+q.e;
+    hpEl.style.width=hp+'%'; hpN.textContent=hp+'%'; $('#qPt').textContent=pt+' คะแนน';
+    setTimeout(()=>{ i++; if(i>=Q.length) finish(); else render(); },2300);
+  });
+  function finish(){
+    $('#quizTop').style.display='none'; $('#quizEnd').classList.add('on');
+    const win=hp<=0;
+    $('#qIc').textContent=win?'🎉':(pt>=60?'💪':'🌱');
+    $('#qTitle').textContent=win?'ทำก้อนความเครียดหมดไปได้แล้ว':(pt>=60?'เกือบแล้ว เหลืออีกนิดเดียว':'ยังไหว ลองอีกรอบ');
+    $('#qTitle').style.color=win?'var(--teal)':'var(--amber)';
+    $('#qMsg').textContent='คุณตอบถูก '+(pt/10)+' จาก '+Q.length+' ข้อ ได้ '+pt+' คะแนน — '+(win?'จำไว้ว่าเทคนิคเหล่านี้ต้องฝึกก่อนถึงวันสอบจริง ไม่ใช่ฝึกครั้งแรกในห้องสอบ':'ลองย้อนกลับไปทบทวนส่วนที่ยังไม่แน่น แล้วกลับมาเล่นใหม่อีกครั้ง');
+    if(win) award('quiz',14,'ทบทวนได้ครบถ้วน · พลังใจ +14'); else award('quizTry',6,'ทบทวนครบทุกข้อแล้ว · พลังใจ +6');
+  }
+  $('#qAgain').addEventListener('click',()=>{
+    i=0; hp=100; pt=0; hpEl.style.width='100%'; hpN.textContent='100%';
+    if(rock){ rock.setScale(1.0); rock.setColor('#B9A9A6'); }
+    $('#quizEnd').classList.remove('on'); $('#quizTop').style.display='grid'; render();
+  });
+  render();
+})();
+
+/* ═══════════ FALLBACK ═══════════ */
+if(!HAS3D){
+  $$('canvas').forEach(c=>{
+    if(c.id==='curve') return;
+    const d=document.createElement('div');
+    d.style.cssText='display:flex;align-items:center;justify-content:center;height:100%;min-height:240px;color:#79839E;font-size:15px;text-align:center;padding:24px';
+    d.textContent='เบราว์เซอร์นี้ไม่รองรับกราฟิก 3 มิติ แต่เนื้อหาและกิจกรรมทั้งหมดยังใช้งานได้ตามปกติ';
+    c.replaceWith(d);
+  });
+}
+</script>
+</body>
+</html>
